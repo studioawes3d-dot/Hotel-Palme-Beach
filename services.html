@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Spa, Restaurant, Piscine | Hôtel Palme Beach Tozeur</title>
+  <meta name="description" content="Découvrez les services de l'Hôtel Palme Beach Tozeur : spa hammam traditionnel, restaurant gastronomique La Palmeraie, piscines extérieures et activités désert.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ── CORRECTIONS SERVICES ── */
+    .service-section {
+      padding: 70px 0;
+    }
+    .service-section--alt {
+      background: var(--color-bg-alt, #f5ede0);
+    }
+    .service-section-grid {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 60px !important;
+      align-items: center !important;
+    }
+    .service-section-grid--reverse {
+      direction: ltr !important;
+    }
+
+    /* Zone images : grande + petite superposée */
+    .service-section-images {
+      position: relative;
+      width: 100%;
+    }
+    .service-img-main {
+      border-radius: 16px;
+      overflow: hidden;
+      width: 100%;
+      margin: 0;
+    }
+    .service-img-main img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+      border-radius: 16px;
+    }
+
+    /* Galerie 3 photos pour le spa */
+    .spa-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 260px 200px;
+      gap: 12px;
+      width: 100%;
+    }
+    .spa-gallery__main {
+      grid-column: 1 / 3;
+      grid-row: 1;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .spa-gallery__main img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+    .spa-gallery__small {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .spa-gallery__small img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌴</span>
+        <span class="logo-text">
+          <span class="logo-name">Palme Beach</span>
+          <span class="logo-sub">Tozeur</span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="chambres.html" class="nav-link">Chambres</a></li>
+        <li><a href="services.html" class="nav-link active" aria-current="page">Services</a></li>
+        <li><a href="reservation.html" class="nav-link">Réservation</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="reservation.html" class="btn-reserve">Réserver</a>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="page-hero" style="background-image: url('images/img12.jpg');" aria-label="Nos services hôteliers">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content">
+        <p class="hero-badge"><i class="fas fa-concierge-bell" aria-hidden="true"></i> Services 5 étoiles</p>
+        <h1 class="page-hero-title">Nos <span class="hero-title-highlight">Services</span></h1>
+        <p class="page-hero-subtitle">Spa, gastronomie, piscine et activités — une expérience complète pour corps et esprit</p>
+      </div>
+    </section>
+
+    <!-- NAVIGATION RAPIDE -->
+    <nav class="services-nav" aria-label="Navigation entre les services">
+      <div class="container">
+        <div class="services-nav-links">
+          <a href="#spa" class="services-nav-link"><i class="fas fa-spa" aria-hidden="true"></i> Spa</a>
+          <a href="#restaurant" class="services-nav-link"><i class="fas fa-utensils" aria-hidden="true"></i> Restaurant</a>
+          <a href="#piscine" class="services-nav-link"><i class="fas fa-swimming-pool" aria-hidden="true"></i> Piscine</a>
+          <a href="#activites" class="services-nav-link"><i class="fas fa-compass" aria-hidden="true"></i> Activités</a>
+          <a href="#evenements" class="services-nav-link"><i class="fas fa-glass-cheers" aria-hidden="true"></i> Événements</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ═══════════ SPA ═══════════ -->
+    <section class="service-section" id="spa" aria-labelledby="spa-title">
+      <div class="container">
+        <div class="service-section-grid">
+
+          <!-- GAUCHE : 3 photos du spa -->
+          <div class="service-section-images">
+            <div class="spa-gallery">
+
+              <!-- Grande photo principale -->
+              <div class="spa-gallery__main">
+                <img src="images/img12.jpg"
+                     alt="Hammam traditionnel de l'Hôtel Palme Beach Tozeur — salle de soins luxueuse"
+                     loading="lazy">
+              </div>
+
+              <!-- Petite photo 1 -->
+              <div class="spa-gallery__small">
+                <img src="images/img13.jpg"
+                     alt="Soin de massage dans le spa de l'Hôtel Palme Beach Tozeur"
+                     loading="lazy">
+              </div>
+
+              <!-- Petite photo 2 -->
+              <div class="spa-gallery__small">
+                <img src="images/img14.jpg"
+                     alt="Espace détente et bien-être au spa de l'Hôtel Palme Beach Tozeur"
+                     loading="lazy">
+              </div>
+
+            </div>
+          </div>
+
+          <!-- DROITE : Infos spa -->
+          <div class="service-section-info">
+            <p class="section-label">Bien-être</p>
+            <h2 class="section-title" id="spa-title">Spa &amp; Hammam Traditionnel</h2>
+            <p class="service-section-desc">
+              Plongez dans un univers de bien-être unique inspiré des rituels ancestraux tunisiens. Notre spa de 800 m² vous propose une gamme complète de soins qui allient techniques traditionnelles et innovations modernes.
+            </p>
+            <p class="service-section-desc">
+              Le hammam, cœur du spa, vous accueille dans une atmosphère de vapeur parfumée au jasmin et à la rose. Laissez nos thérapeutes expertement formés vous guider dans un voyage sensoriel inoubliable.
+            </p>
+
+            <div class="service-offerings">
+              <h3 class="offerings-title">Nos prestations</h3>
+              <div class="offerings-grid">
+                <div class="offering-card">
+                  <i class="fas fa-fire offering-icon" aria-hidden="true"></i>
+                  <h4>Hammam Traditionnel</h4>
+                  <p>Gommage au savon noir, kessa et rituel complet — 90 min</p>
+                  <span class="offering-price">À partir de 80 TND</span>
+                </div>
+                <div class="offering-card">
+                  <i class="fas fa-hands offering-icon" aria-hidden="true"></i>
+                  <h4>Massage Relaxant</h4>
+                  <p>Huiles d'argan bio, techniques suédoises — 60 min</p>
+                  <span class="offering-price">À partir de 95 TND</span>
+                </div>
+                <div class="offering-card">
+                  <i class="fas fa-leaf offering-icon" aria-hidden="true"></i>
+                  <h4>Soin du Visage</h4>
+                  <p>Masque aux dattes de Tozeur, hydratation profonde — 45 min</p>
+                  <span class="offering-price">À partir de 70 TND</span>
+                </div>
+                <div class="offering-card">
+                  <i class="fas fa-gem offering-icon" aria-hidden="true"></i>
+                  <h4>Rituel Royal</h4>
+                  <p>Hammam + massage + soin visage — 180 min</p>
+                  <span class="offering-price">À partir de 220 TND</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-hours" aria-label="Horaires du spa">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              <span><strong>Horaires :</strong> 8h00 – 21h00, tous les jours</span>
+            </div>
+            <a href="reservation.html?service=spa" class="btn btn-primary">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i>
+              Réserver un soin
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ RESTAURANT ═══════════ -->
+    <section class="service-section service-section--alt" id="restaurant" aria-labelledby="restaurant-title">
+      <div class="container">
+        <div class="service-section-grid service-section-grid--reverse">
+
+          <!-- GAUCHE : Infos restaurant -->
+          <div class="service-section-info">
+            <p class="section-label">Gastronomie</p>
+            <h2 class="section-title" id="restaurant-title">Restaurant La Palmeraie</h2>
+            <p class="service-section-desc">
+              Au cœur d'un jardin de palmiers centenaires, notre restaurant gastronomique vous invite à découvrir la cuisine tunisienne réinventée par notre chef étoilé Ahmed Karray. Chaque plat raconte une histoire, celle des saveurs du Maghreb sublimées par la créativité contemporaine.
+            </p>
+            <p class="service-section-desc">
+              Les produits frais sont sourcés auprès des producteurs locaux de la région de Tozeur : dattes Deglet Nour, huile d'olive de Sfax, poissons du Golfe de Gabès.
+            </p>
+
+            <div class="menu-highlights">
+              <h3 class="offerings-title">Nos spécialités</h3>
+              <div class="menu-grid">
+                <div class="menu-item">
+                  <span class="menu-item-name">Couscous Royal aux 7 légumes</span>
+                  <span class="menu-item-price">48 TND</span>
+                </div>
+                <div class="menu-item">
+                  <span class="menu-item-name">Loup de mer en croûte d'herbes</span>
+                  <span class="menu-item-price">65 TND</span>
+                </div>
+                <div class="menu-item">
+                  <span class="menu-item-name">Brick à l'œuf, thon &amp; câpres</span>
+                  <span class="menu-item-price">22 TND</span>
+                </div>
+                <div class="menu-item">
+                  <span class="menu-item-name">Makroudh aux dattes de Tozeur</span>
+                  <span class="menu-item-price">18 TND</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-hours">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              <span>
+                <strong>Petit-déjeuner :</strong> 7h00 – 10h30 &nbsp;|&nbsp;
+                <strong>Déjeuner :</strong> 12h00 – 15h00 &nbsp;|&nbsp;
+                <strong>Dîner :</strong> 19h00 – 22h30
+              </span>
+            </div>
+            <a href="reservation.html?service=restaurant" class="btn btn-primary">
+              <i class="fas fa-utensils" aria-hidden="true"></i>
+              Réserver une table
+            </a>
+          </div>
+
+          <!-- DROITE : Photos restaurant -->
+          <div class="service-section-images">
+            <figure class="service-img-main">
+              <img src="images/img16.jpg"
+                   alt="Table dressée au restaurant La Palmeraie avec vue sur le jardin de palmiers"
+                   loading="lazy">
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PISCINE ═══════════ -->
+    <section class="service-section" id="piscine" aria-labelledby="piscine-title">
+      <div class="container">
+        <div class="service-section-grid">
+
+          <!-- GAUCHE : Photo piscine -->
+          <div class="service-section-images">
+            <figure class="service-img-main">
+              <img src="images/img3.jpg"
+                   alt="Piscine extérieure panoramique de l'hôtel Palme Beach avec vue sur la palmeraie"
+                   loading="lazy">
+            </figure>
+          </div>
+
+          <!-- DROITE : Infos piscine -->
+          <div class="service-section-info">
+            <p class="section-label">Détente aquatique</p>
+            <h2 class="section-title" id="piscine-title">Piscines &amp; Espace Aquatique</h2>
+            <p class="service-section-desc">
+              Trois piscines complètent l'offre aquatique de l'hôtel : une piscine panoramique de 25 m surplombant la palmeraie, une piscine intérieure chauffée accessible toute l'année, et un espace aquatique dédié aux familles avec toboggans et jeux d'eau.
+            </p>
+
+            <div class="pools-grid" aria-label="Nos piscines">
+              <div class="pool-card">
+                <i class="fas fa-swimming-pool pool-icon" aria-hidden="true"></i>
+                <div>
+                  <h4>Piscine Panoramique</h4>
+                  <p>25 mètres, vue sur la palmeraie, chaises longues, bar piscine</p>
+                  <span class="pool-hours">8h – 20h</span>
+                </div>
+              </div>
+              <div class="pool-card">
+                <i class="fas fa-thermometer-half pool-icon" aria-hidden="true"></i>
+                <div>
+                  <h4>Piscine Intérieure</h4>
+                  <p>Chauffée à 28°C toute l'année, nage libre et aquagym</p>
+                  <span class="pool-hours">7h – 22h</span>
+                </div>
+              </div>
+              <div class="pool-card">
+                <i class="fas fa-child pool-icon" aria-hidden="true"></i>
+                <div>
+                  <h4>Espace Famille</h4>
+                  <p>Toboggans, pataugeoire, animation enfants en saison</p>
+                  <span class="pool-hours">9h – 18h</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-hours">
+              <i class="fas fa-info-circle" aria-hidden="true"></i>
+              <span>Serviettes et chaises longues incluses — Bar piscine ouvert 10h–19h</span>
+            </div>
+            <a href="reservation.html" class="btn btn-primary">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i>
+              Réserver votre séjour
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ACTIVITÉS ═══════════ -->
+    <section class="activities-section" id="activites" aria-labelledby="activites-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Découverte</p>
+          <h2 class="section-title" id="activites-title">Activités &amp; Excursions</h2>
+          <p class="section-description">Partez à la découverte du désert et de la culture de Tozeur avec nos guides experts</p>
+        </div>
+        <div class="activities-grid">
+          <article class="activity-card">
+            <div class="activity-card__img-wrapper">
+              <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=500&q=80"
+                   alt="Excursion à dos de dromadaire dans les dunes du Sahara près de Tozeur"
+                   loading="lazy">
+            </div>
+            <div class="activity-card__body">
+              <h3>Excursion Sahara</h3>
+              <p>Balade à dos de dromadaire au coucher du soleil sur les dunes de Chott el-Djerid.</p>
+              <div class="activity-meta">
+                <span><i class="fas fa-clock" aria-hidden="true"></i> 3 heures</span>
+                <span><i class="fas fa-users" aria-hidden="true"></i> 2–10 personnes</span>
+              </div>
+              <a href="contact.html" class="btn btn-outline btn-sm">Réserver</a>
+            </div>
+          </article>
+          <article class="activity-card">
+            <div class="activity-card__img-wrapper">
+              <img src="images/img15.jpg"
+                   alt="Visite de la palmeraie de Tozeur avec un guide local expert"
+                   loading="lazy">
+            </div>
+            <div class="activity-card__body">
+              <h3>Visite de la Palmeraie</h3>
+              <p>Exploration guidée des 200 000 palmiers de Tozeur, rencontre avec les agriculteurs locaux.</p>
+              <div class="activity-meta">
+                <span><i class="fas fa-clock" aria-hidden="true"></i> 2 heures</span>
+                <span><i class="fas fa-users" aria-hidden="true"></i> Toute taille</span>
+              </div>
+              <a href="contact.html" class="btn btn-outline btn-sm">Réserver</a>
+            </div>
+          </article>
+          <article class="activity-card">
+            <div class="activity-card__img-wrapper">
+              <img src="images/img17.jpg"
+                   alt="Quad dans le désert de Tozeur au coucher du soleil"
+                   loading="lazy">
+            </div>
+            <div class="activity-card__body">
+              <h3>Quad &amp; 4x4 Désert</h3>
+              <p>Aventure tout-terrain dans les paysages lunaires du désert tunisien. Sensations garanties !</p>
+              <div class="activity-meta">
+                <span><i class="fas fa-clock" aria-hidden="true"></i> 4 heures</span>
+                <span><i class="fas fa-users" aria-hidden="true"></i> 2–8 personnes</span>
+              </div>
+              <a href="contact.html" class="btn btn-outline btn-sm">Réserver</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ÉVÉNEMENTS ═══════════ -->
+    <section class="events-section" id="evenements" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Réceptions</p>
+          <h2 class="section-title" id="events-title">Séminaires &amp; Événements</h2>
+          <p class="section-description">Confiez-nous l'organisation de vos événements professionnels et privés dans un cadre d'exception</p>
+        </div>
+        <div class="events-grid">
+          <div class="event-card">
+            <i class="fas fa-briefcase event-icon" aria-hidden="true"></i>
+            <h3>Séminaires d'entreprise</h3>
+            <p>Salle de conférences équipée, matériel audiovisuel, team building. Capacité : 20 à 120 personnes.</p>
+            <a href="contact.html" class="btn btn-outline btn-sm">Demander un devis</a>
+          </div>
+          <div class="event-card event-card--featured">
+            <i class="fas fa-ring event-icon" aria-hidden="true"></i>
+            <h3>Mariages &amp; Réceptions</h3>
+            <p>Votre mariage de rêve dans la palmeraie. Décoration sur mesure, buffet gastronomique. Jusqu'à 300 invités.</p>
+            <a href="contact.html" class="btn btn-primary btn-sm">Planifier mon mariage</a>
+          </div>
+          <div class="event-card">
+            <i class="fas fa-birthday-cake event-icon" aria-hidden="true"></i>
+            <h3>Célébrations privées</h3>
+            <p>Anniversaires, dîners de gala, fêtes privées. Menu exclusif sur mesure. Capacité : 10 à 80 personnes.</p>
+            <a href="contact.html" class="btn btn-outline btn-sm">Demander un devis</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="logo-icon">🌴</span>
+            <span class="footer-logo-text"><span>Palme Beach</span><small>Tozeur</small></span>
+          </a>
+          <p class="footer-description">Votre oasis de luxe au cœur du désert tunisien.</p>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Liens rapides">
+          <h3 class="footer-nav-title">Navigation</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="chambres.html" class="footer-link">Chambres</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="reservation.html" class="footer-link">Réservation</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h3 class="footer-nav-title">Contact</h3>
+          <address class="footer-address">
+            <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Route de la Palmeraie, 2200 Tozeur</p>
+            <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+21676123456">+216 76 123 456</a></p>
+            <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@palmebeachtozeur.tn">contact@palmebeachtozeur.tn</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2025 Hôtel Palme Beach Tozeur. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retourner en haut">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.querySelector('.nav-links');
+    if (hamburger) {
+      hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', navLinks.classList.contains('active'));
+      });
+    }
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    const btn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => btn.classList.toggle('visible', window.scrollY > 400));
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+
+</body>
+</html>

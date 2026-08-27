@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hôtel Palme Beach Tozeur</title>
+  <meta name="description" content="Contactez l'Hôtel Palme Beach Tozeur. Téléphone, e-mail, adresse et formulaire de contact. Notre équipe répond sous 24h.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION — identique sur toutes les pages
+       ═══════════════════════════════════════ -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a href="index.html" class="logo" aria-label="Hôtel Palme Beach Tozeur — Accueil">
+        <span class="logo-icon">🌴</span>
+        <span class="logo-text">
+          <span class="logo-name">Palme Beach</span>
+          <span class="logo-sub">Tozeur</span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"       class="nav-link">Accueil</a></li>
+        <li><a href="chambres.html"    class="nav-link">Chambres</a></li>
+        <li><a href="services.html"    class="nav-link">Services</a></li>
+        <li><a href="reservation.html" class="nav-link">Réservation</a></li>
+        <li><a href="contact.html"     class="nav-link active" aria-current="page">Contact</a></li>
+      </ul>
+      <a href="reservation.html" class="btn-reserve">Réserver</a>
+      <button class="hamburger" id="hamburger"
+              aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+         HERO CONTACT
+         ═══════════════════════════════════════ -->
+    <section class="page-hero page-hero--short"
+  style="background-image: url('images/img3.jpg');"
+  aria-label="Page de contact">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content">
+        <p class="hero-badge">
+          <i class="fas fa-headset" aria-hidden="true"></i>
+          Disponible 24h/24 — 7j/7
+        </p>
+        <h1 class="page-hero-title">
+          Nous <span class="hero-title-highlight">Contacter</span>
+        </h1>
+        <p class="page-hero-subtitle">
+          Notre équipe est à votre disposition pour toute question ou demande
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CARTES D'INFORMATIONS DE CONTACT
+         ═══════════════════════════════════════ -->
+    <section class="contact-info-section" aria-labelledby="contact-info-title">
+      <div class="container">
+
+        <h2 class="sr-only" id="contact-info-title">Nos coordonnées</h2>
+
+        <div class="contact-cards-grid">
+
+          <!-- CARTE TÉLÉPHONE -->
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon" aria-hidden="true">
+              <i class="fas fa-phone"></i>
+            </div>
+            <h3 class="contact-info-card__title">Téléphone</h3>
+            <p class="contact-info-card__text">Réception principale</p>
+            <a href="tel:+21676123456" class="contact-info-card__value">
+              +216 76 123 456
+            </a>
+            <p class="contact-info-card__note">Disponible 24h/24</p>
+          </div>
+
+          <!-- CARTE EMAIL -->
+          <div class="contact-info-card contact-info-card--featured">
+            <div class="contact-info-card__icon" aria-hidden="true">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3 class="contact-info-card__title">E-mail</h3>
+            <p class="contact-info-card__text">Pour toute demande</p>
+            <a href="mailto:contact@palmebeachtozeur.tn" class="contact-info-card__value">
+              contact@palmebeachtozeur.tn
+            </a>
+            <p class="contact-info-card__note">Réponse sous 24h</p>
+          </div>
+
+          <!-- CARTE ADRESSE -->
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon" aria-hidden="true">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3 class="contact-info-card__title">Adresse</h3>
+            <p class="contact-info-card__text">Notre localisation</p>
+            <address class="contact-info-card__value contact-info-card__address">
+              Route de la Palmeraie<br>
+              2200 Tozeur, Tunisie
+            </address>
+            <p class="contact-info-card__note">À 5 min du centre-ville</p>
+          </div>
+
+          <!-- CARTE HORAIRES -->
+          <div class="contact-info-card">
+            <div class="contact-info-card__icon" aria-hidden="true">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3 class="contact-info-card__title">Horaires</h3>
+            <p class="contact-info-card__text">Réception ouverte</p>
+            <p class="contact-info-card__value">24h/24 — 7j/7</p>
+            <p class="contact-info-card__note">Check-in : 14h · Check-out : 12h</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FORMULAIRE + CARTE GOOGLE MAPS
+         ═══════════════════════════════════════ -->
+    <section class="contact-main-section" aria-labelledby="contact-form-title">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- FORMULAIRE DE CONTACT -->
+          <div class="contact-form-wrapper">
+            <div class="section-header section-header--left">
+              <p class="section-label">Nous écrire</p>
+              <h2 class="section-title" id="contact-form-title">Envoyez-nous un message</h2>
+              <p class="section-description">
+                Remplissez ce formulaire et notre équipe vous répondra dans les plus brefs délais.
+              </p>
+            </div>
+
+            <form class="contact-form"
+                  id="contactForm"
+                  action="#"
+                  method="post"
+                  novalidate
+                  aria-label="Formulaire de contact">
+
+              <!-- LIGNE : Prénom + Nom -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ct-firstname" class="form-label">
+                    Prénom <span class="required" aria-label="obligatoire">*</span>
+                  </label>
+                  <input type="text"
+                         id="ct-firstname"
+                         name="firstname"
+                         class="form-input"
+                         placeholder="Votre prénom"
+                         required
+                         aria-required="true"
+                         autocomplete="given-name">
+                  <span class="form-error" id="ct-firstname-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="ct-lastname" class="form-label">
+                    Nom <span class="required" aria-label="obligatoire">*</span>
+                  </label>
+                  <input type="text"
+                         id="ct-lastname"
+                         name="lastname"
+                         class="form-input"
+                         placeholder="Votre nom"
+                         required
+                         aria-required="true"
+                         autocomplete="family-name">
+                  <span class="form-error" id="ct-lastname-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <!-- LIGNE : Email + Téléphone -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ct-email" class="form-label">
+                    E-mail <span class="required" aria-label="obligatoire">*</span>
+                  </label>
+                  <input type="email"
+                         id="ct-email"
+                         name="email"
+                         class="form-input"
+                         placeholder="votre@email.com"
+                         required
+                         aria-required="true"
+                         autocomplete="email">
+                  <span class="form-error" id="ct-email-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="ct-phone" class="form-label">Téléphone</label>
+                  <input type="tel"
+                         id="ct-phone"
+                         name="phone"
+                         class="form-input"
+                         placeholder="+216 XX XXX XXX"
+                         autocomplete="tel">
+                </div>
+              </div>
+
+              <!-- SUJET -->
+              <div class="form-group">
+                <label for="ct-subject" class="form-label">
+                  Sujet <span class="required" aria-label="obligatoire">*</span>
+                </label>
+                <select id="ct-subject"
+                        name="subject"
+                        class="form-input"
+                        required
+                        aria-required="true">
+                  <option value="" disabled selected>-- Sélectionner un sujet --</option>
+                  <option value="reservation">Demande de réservation</option>
+                  <option value="info">Informations générales</option>
+                  <option value="spa">Réservation Spa</option>
+                  <option value="restaurant">Réservation Restaurant</option>
+                  <option value="evenement">Organisation d'événement</option>
+                  <option value="groupe">Réservation de groupe</option>
+                  <option value="reclamation">Réclamation</option>
+                  <option value="autre">Autre demande</option>
+                </select>
+                <span class="form-error" id="ct-subject-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- MESSAGE -->
+              <div class="form-group">
+                <label for="ct-message" class="form-label">
+                  Message <span class="required" aria-label="obligatoire">*</span>
+                </label>
+                <textarea id="ct-message"
+                          name="message"
+                          class="form-input form-textarea"
+                          rows="6"
+                          maxlength="1000"
+                          placeholder="Décrivez votre demande en détail..."
+                          required
+                          aria-required="true"
+                          aria-describedby="ct-message-count ct-message-error"></textarea>
+                <div class="textarea-footer">
+                  <span class="form-error" id="ct-message-error" role="alert" aria-live="polite"></span>
+                  <span class="char-count" id="ct-message-count" aria-live="polite">0 / 1000</span>
+                </div>
+              </div>
+
+              <!-- ACCORD RGPD -->
+              <div class="form-group">
+                <label class="option-checkbox">
+                  <input type="checkbox"
+                         id="ct-rgpd"
+                         name="rgpd"
+                         class="checkbox-input"
+                         required
+                         aria-required="true"
+                         aria-describedby="ct-rgpd-error">
+                  <span class="checkbox-custom" aria-hidden="true"></span>
+                  <span class="checkbox-label">
+                    J'accepte que mes données soient utilisées pour traiter ma demande,
+                    conformément à notre <a href="#" class="terms-link">politique de confidentialité</a>.
+                    <span class="required" aria-label="obligatoire">*</span>
+                  </span>
+                </label>
+                <span class="form-error" id="ct-rgpd-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-large btn-submit">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                Envoyer mon message
+              </button>
+
+            </form>
+
+            <!-- Message de succès -->
+            <div class="success-message" id="ctSuccessMessage" hidden role="status" aria-live="assertive">
+              <div class="success-icon" aria-hidden="true"><i class="fas fa-check-circle"></i></div>
+              <h3>Message envoyé !</h3>
+              <p>Merci pour votre message. Notre équipe vous répondra dans les 24 heures.</p>
+              <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
+            </div>
+
+          </div>
+
+          <!-- CARTE MAPS + INFOS PRATIQUES -->
+          <aside class="contact-aside" aria-label="Informations pratiques et localisation">
+
+            <!-- Google Maps -->
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.8!2d8.1335!3d33.9202!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDU1JzEyLjciTiA4wrAwNyczNi42IkU!5e0!3m2!1sfr!2stn"
+                width="100%"
+                height="280"
+                style="border:0; border-radius: 12px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Carte de localisation de l'Hôtel Palme Beach Tozeur">
+              </iframe>
+            </div>
+
+            <!-- Infos pratiques pour s'y rendre -->
+            <div class="how-to-get" aria-label="Comment se rendre à l'hôtel">
+              <h3 class="how-title">
+                <i class="fas fa-directions" aria-hidden="true"></i>
+                Comment nous rejoindre
+              </h3>
+
+              <div class="transport-item">
+                <div class="transport-icon" aria-hidden="true">
+                  <i class="fas fa-plane"></i>
+                </div>
+                <div class="transport-info">
+                  <h4>Depuis l'aéroport de Tozeur</h4>
+                  <p>Aéroport Tozeur-Nefta à <strong>8 km</strong> — 15 min en taxi ou transfert hôtel</p>
+                </div>
+              </div>
+
+              <div class="transport-item">
+                <div class="transport-icon" aria-hidden="true">
+                  <i class="fas fa-car"></i>
+                </div>
+                <div class="transport-info">
+                  <h4>En voiture</h4>
+                  <p>Depuis Tunis : <strong>450 km</strong> (autoroute A1 + RN3) — environ 4h30</p>
+                  <p>Depuis Sfax : <strong>200 km</strong> — environ 2h00</p>
+                </div>
+              </div>
+
+              <div class="transport-item">
+                <div class="transport-icon" aria-hidden="true">
+                  <i class="fas fa-bus"></i>
+                </div>
+                <div class="transport-info">
+                  <h4>En bus (SNTRI)</h4>
+                  <p>Lignes directes depuis Tunis, Sfax et Gafsa. Gare routière à <strong>3 km</strong> de l'hôtel.</p>
+                </div>
+              </div>
+
+              <div class="transport-item">
+                <div class="transport-icon" aria-hidden="true">
+                  <i class="fas fa-train"></i>
+                </div>
+                <div class="transport-info">
+                  <h4>En train</h4>
+                  <p>Gare de Tozeur à <strong>2 km</strong>. Ligne Metlaoui-Tozeur (train touristique Lézard Rouge disponible).</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="contact-social">
+              <h3 class="contact-social-title">Suivez-nous</h3>
+              <div class="social-links social-links--large" aria-label="Nos réseaux sociaux">
+                <a href="#" class="social-link" aria-label="Suivre sur Facebook">
+                  <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                  <span>Facebook</span>
+                </a>
+                <a href="#" class="social-link" aria-label="Suivre sur Instagram">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                  <span>Instagram</span>
+                </a>
+                <a href="#" class="social-link" aria-label="Suivre sur TripAdvisor">
+                  <i class="fab fa-tripadvisor" aria-hidden="true"></i>
+                  <span>TripAdvisor</span>
+                </a>
+              </div>
+            </div>
+
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ RAPIDE -->
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Questions fréquentes</p>
+          <h2 class="section-title" id="faq-title">Vous avez des questions ?</h2>
+        </div>
+        <div class="faq-grid">
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              Quels sont les horaires de check-in et check-out ?
+              <i class="fas fa-chevron-down faq-arrow" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Le check-in est possible à partir de <strong>14h00</strong>. Le check-out doit se faire avant <strong>12h00</strong>. Nous pouvons proposer un late check-out jusqu'à 16h00 selon disponibilité (supplément applicable). Les bagages peuvent être stockés gratuitement à la réception.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <i class="fas fa-paw" aria-hidden="true"></i>
+              Les animaux de compagnie sont-ils acceptés ?
+              <i class="fas fa-chevron-down faq-arrow" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Nous acceptons les petits animaux de compagnie (moins de 8 kg) dans certaines catégories de chambres. Un supplément de <strong>30 TND/nuit</strong> est applicable. Merci de nous prévenir lors de la réservation.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <i class="fas fa-parking" aria-hidden="true"></i>
+              Y a-t-il un parking à l'hôtel ?
+              <i class="fas fa-chevron-down faq-arrow" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Oui, l'hôtel dispose d'un grand parking privatif sécurisé et <strong>gratuit</strong> pour tous les résidents. Un garage couvert est également disponible sur réservation (supplément de 15 TND/nuit).</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <i class="fas fa-wifi" aria-hidden="true"></i>
+              Le Wi-Fi est-il inclus ?
+              <i class="fas fa-chevron-down faq-arrow" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Le Wi-Fi haut débit est <strong>gratuit et illimité</strong> dans toutes les chambres et les espaces communs de l'hôtel. La connexion fibre optique garantit une excellente vitesse pour le travail ou les loisirs.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <i class="fas fa-child" aria-hidden="true"></i>
+              Quels services sont disponibles pour les familles ?
+              <i class="fas fa-chevron-down faq-arrow" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Nous proposons des lits bébé gratuits (sur demande), des menus enfants au restaurant, un espace aquatique dédié aux enfants, et des animations en haute saison. Les enfants de moins de 5 ans séjournent gratuitement.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <i class="fas fa-credit-card" aria-hidden="true"></i>
+              Quels moyens de paiement acceptez-vous ?
+              <i class="fas fa-chevron-down faq-arrow" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Nous acceptons les cartes Visa, Mastercard, les virements bancaires et les paiements en espèces (TND, EUR, USD). Le paiement en ligne via notre site est sécurisé par protocole SSL.</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo" aria-label="Hôtel Palme Beach Tozeur">
+            <span class="logo-icon">🌴</span>
+            <span class="footer-logo-text"><span>Palme Beach</span><small>Tozeur</small></span>
+          </a>
+          <p class="footer-description">Votre oasis de luxe au cœur du désert tunisien. 5 étoiles, service d'exception.</p>
+          <div class="social-links" aria-label="Nos réseaux sociaux">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Liens rapides">
+          <h3 class="footer-nav-title">Navigation</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html"       class="footer-link">Accueil</a></li>
+            <li><a href="chambres.html"    class="footer-link">Chambres &amp; Suites</a></li>
+            <li><a href="services.html"    class="footer-link">Services</a></li>
+            <li><a href="reservation.html" class="footer-link">Réservation</a></li>
+            <li><a href="contact.html"     class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h3 class="footer-nav-title">Contact direct</h3>
+          <address class="footer-address">
+            <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Route de la Palmeraie, 2200 Tozeur</p>
+            <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+21676123456">+216 76 123 456</a></p>
+            <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@palmebeachtozeur.tn">contact@palmebeachtozeur.tn</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2025 Hôtel Palme Beach Tozeur. Tous droits réservés.</p>
+        <nav class="legal-links" aria-label="Liens légaux">
+          <a href="#" class="legal-link">Confidentialité</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="legal-link">CGV</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="legal-link">Mentions légales</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retourner en haut">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script>
+    /* ── Navigation ── */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.querySelector('.nav-links');
+    if (hamburger) {
+      hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', navLinks.classList.contains('active'));
+      });
+    }
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+
+    /* ── Retour en haut ── */
+    const btop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => btop.classList.toggle('visible', window.scrollY > 400));
+    btop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    /* ── Compteur textarea ── */
+    const msg   = document.getElementById('ct-message');
+    const count = document.getElementById('ct-message-count');
+    if (msg) msg.addEventListener('input', () => count.textContent = msg.value.length + ' / 1000');
+
+    /* ── Validation formulaire contact ── */
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      let valid = true;
+
+      const fields = [
+        { id: 'ct-firstname', err: 'ct-firstname-error', msg: 'Veuillez entrer votre prénom.' },
+        { id: 'ct-lastname',  err: 'ct-lastname-error',  msg: 'Veuillez entrer votre nom.'    },
+        { id: 'ct-email',     err: 'ct-email-error',     msg: 'Veuillez entrer votre e-mail.' },
+        { id: 'ct-subject',   err: 'ct-subject-error',   msg: 'Veuillez choisir un sujet.'    },
+        { id: 'ct-message',   err: 'ct-message-error',   msg: 'Veuillez écrire votre message.'},
+      ];
+
+      fields.forEach(f => {
+        const input = document.getElementById(f.id);
+        const errEl = document.getElementById(f.err);
+        if (!input.value.trim()) {
+          errEl.textContent = f.msg;
+          input.classList.add('input-error');
+          valid = false;
+        } else {
+          errEl.textContent = '';
+          input.classList.remove('input-error');
+        }
+      });
+
+      const rgpd  = document.getElementById('ct-rgpd');
+      const rgpdE = document.getElementById('ct-rgpd-error');
+      if (!rgpd.checked) { rgpdE.textContent = 'Veuillez accepter la politique de confidentialité.'; valid = false; }
+      else               { rgpdE.textContent = ''; }
+
+      if (valid) {
+        this.hidden = true;
+        document.getElementById('ctSuccessMessage').hidden = false;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  </script>
+  <!-- Connexion au backend -->
+  <script src="api.js"></script>
+
+</body>
+</html>
+</body>
+</html>

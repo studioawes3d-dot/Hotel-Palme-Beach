@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation en ligne | Hôtel Palme Beach Tozeur</title>
+  <meta name="description" content="Réservez votre chambre en ligne à l'Hôtel Palme Beach Tozeur. Disponibilités en temps réel, confirmation immédiate. Meilleur tarif garanti.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a href="index.html" class="logo"><span class="logo-icon">🌴</span><span class="logo-text"><span class="logo-name">Palme Beach</span><span class="logo-sub">Tozeur</span></span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="chambres.html" class="nav-link">Chambres</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="reservation.html" class="nav-link active" aria-current="page">Réservation</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="reservation.html" class="btn-reserve">Réserver</a>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO RÉSERVATION -->
+    <section class="page-hero page-hero--short" style="background-image: url('images/img13.jpg');" aria-label="Page de réservation">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content">
+        <p class="hero-badge"><i class="fas fa-calendar-check" aria-hidden="true"></i> Confirmation immédiate</p>
+        <h1 class="page-hero-title">Votre <span class="hero-title-highlight">Réservation</span></h1>
+        <p class="page-hero-subtitle">Meilleur tarif garanti — Annulation gratuite jusqu'à 48h avant</p>
+      </div>
+    </section>
+
+    <!-- FORMULAIRE + RÉSUMÉ -->
+    <section class="reservation-section" aria-labelledby="reservation-title">
+      <div class="container">
+        <div class="reservation-layout">
+
+          <!-- FORMULAIRE PRINCIPAL -->
+          <div class="reservation-form-wrapper">
+
+            <!-- Étapes de progression -->
+            <div class="reservation-steps" aria-label="Étapes de la réservation">
+              <div class="step step--active" aria-current="step">
+                <span class="step-number">1</span>
+                <span class="step-label">Votre séjour</span>
+              </div>
+              <div class="step-divider" aria-hidden="true"></div>
+              <div class="step" aria-label="Étape 2 : Vos informations">
+                <span class="step-number">2</span>
+                <span class="step-label">Vos infos</span>
+              </div>
+              <div class="step-divider" aria-hidden="true"></div>
+              <div class="step" aria-label="Étape 3 : Confirmation">
+                <span class="step-number">3</span>
+                <span class="step-label">Confirmation</span>
+              </div>
+            </div>
+
+            <h2 class="reservation-form-title" id="reservation-title">
+              <i class="fas fa-bed" aria-hidden="true"></i>
+              Détails de votre séjour
+            </h2>
+
+            <!--
+              FORMULAIRE DE RÉSERVATION COMPLET
+              novalidate → on gère la validation nous-mêmes en JavaScript
+            -->
+            <form class="reservation-form"
+                  id="reservationForm"
+                  action="#"
+                  method="post"
+                  novalidate
+                  aria-label="Formulaire de réservation">
+
+              <!-- SECTION 1 : DATES -->
+              <fieldset class="form-fieldset">
+                <!--
+                  <fieldset> regroupe des champs liés.
+                  <legend> = le titre du groupe.
+                  Meilleure accessibilité que de simples <div>.
+                -->
+                <legend class="fieldset-legend">
+                  <i class="fas fa-calendar" aria-hidden="true"></i>
+                  Dates du séjour
+                </legend>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="res-checkin" class="form-label">
+                      Date d'arrivée <span class="required" aria-label="champ obligatoire">*</span>
+                    </label>
+                    <input type="date"
+                           id="res-checkin"
+                           name="checkin"
+                           class="form-input"
+                           required
+                           aria-required="true"
+                           aria-describedby="checkin-error">
+                    <!-- Zone d'erreur (affichée par JavaScript si champ vide) -->
+                    <span class="form-error" id="checkin-error" role="alert" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-checkout" class="form-label">
+                      Date de départ <span class="required" aria-label="champ obligatoire">*</span>
+                    </label>
+                    <input type="date"
+                           id="res-checkout"
+                           name="checkout"
+                           class="form-input"
+                           required
+                           aria-required="true"
+                           aria-describedby="checkout-error">
+                    <span class="form-error" id="checkout-error" role="alert" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <!-- Résumé durée du séjour (calculé en JS) -->
+                <div class="stay-duration" id="stayDuration" aria-live="polite"></div>
+
+              </fieldset>
+
+              <!-- SECTION 2 : CHAMBRE & VOYAGEURS -->
+              <fieldset class="form-fieldset">
+                <legend class="fieldset-legend">
+                  <i class="fas fa-bed" aria-hidden="true"></i>
+                  Chambre &amp; Voyageurs
+                </legend>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="res-room" class="form-label">
+                      Type de chambre <span class="required" aria-label="champ obligatoire">*</span>
+                    </label>
+                    <select id="res-room"
+                            name="chambre"
+                            class="form-input"
+                            required
+                            aria-required="true"
+                            aria-describedby="room-price-info">
+                      <option value="" disabled selected>-- Sélectionner une chambre --</option>
+                      <option value="oasis" data-price="120">Chambre Oasis — 120 TND/nuit</option>
+                      <option value="desert" data-price="280">Suite Désert — 280 TND/nuit</option>
+                      <option value="royal" data-price="580">Suite Palme Royal — 580 TND/nuit</option>
+                    </select>
+                    <span class="form-hint" id="room-price-info">Le prix total sera calculé selon vos dates</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-adults" class="form-label">Adultes</label>
+                    <select id="res-adults" name="adults" class="form-input">
+                      <option value="1">1 adulte</option>
+                      <option value="2" selected>2 adultes</option>
+                      <option value="3">3 adultes</option>
+                      <option value="4">4 adultes</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="res-children" class="form-label">Enfants (moins de 12 ans)</label>
+                    <select id="res-children" name="children" class="form-input">
+                      <option value="0" selected>Aucun enfant</option>
+                      <option value="1">1 enfant</option>
+                      <option value="2">2 enfants</option>
+                      <option value="3">3 enfants</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-pension" class="form-label">Formule</label>
+                    <select id="res-pension" name="pension" class="form-input">
+                      <option value="room">Chambre seule</option>
+                      <option value="bb" selected>Petit-déjeuner inclus</option>
+                      <option value="hb">Demi-pension</option>
+                      <option value="fb">Pension complète</option>
+                      <option value="all">Tout inclus</option>
+                    </select>
+                  </div>
+                </div>
+
+              </fieldset>
+
+              <!-- SECTION 3 : INFORMATIONS PERSONNELLES -->
+              <fieldset class="form-fieldset">
+                <legend class="fieldset-legend">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  Vos informations personnelles
+                </legend>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="res-civility" class="form-label">Civilité</label>
+                    <select id="res-civility" name="civility" class="form-input">
+                      <option value="m">M.</option>
+                      <option value="mme">Mme</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="res-firstname" class="form-label">
+                      Prénom <span class="required" aria-label="obligatoire">*</span>
+                    </label>
+                    <input type="text"
+                           id="res-firstname"
+                           name="firstname"
+                           class="form-input"
+                           placeholder="Votre prénom"
+                           required
+                           aria-required="true"
+                           autocomplete="given-name">
+                    <span class="form-error" id="firstname-error" role="alert" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-lastname" class="form-label">
+                      Nom <span class="required" aria-label="obligatoire">*</span>
+                    </label>
+                    <input type="text"
+                           id="res-lastname"
+                           name="lastname"
+                           class="form-input"
+                           placeholder="Votre nom de famille"
+                           required
+                           aria-required="true"
+                           autocomplete="family-name">
+                    <span class="form-error" id="lastname-error" role="alert" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="res-email" class="form-label">
+                      Adresse e-mail <span class="required" aria-label="obligatoire">*</span>
+                    </label>
+                    <!--
+                      type="email" → le navigateur vérifie que le format est correct (contient @)
+                      autocomplete → aide le navigateur à remplir automatiquement
+                    -->
+                    <input type="email"
+                           id="res-email"
+                           name="email"
+                           class="form-input"
+                           placeholder="exemple@email.com"
+                           required
+                           aria-required="true"
+                           autocomplete="email">
+                    <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-phone" class="form-label">
+                      Téléphone <span class="required" aria-label="obligatoire">*</span>
+                    </label>
+                    <!--
+                      type="tel" → affiche le clavier numérique sur mobile
+                    -->
+                    <input type="tel"
+                           id="res-phone"
+                           name="phone"
+                           class="form-input"
+                           placeholder="+216 XX XXX XXX"
+                           required
+                           aria-required="true"
+                           autocomplete="tel">
+                    <span class="form-error" id="phone-error" role="alert" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-country" class="form-label">Pays de résidence</label>
+                  <select id="res-country" name="country" class="form-input" autocomplete="country">
+                    <option value="TN" selected>Tunisie</option>
+                    <option value="FR">France</option>
+                    <option value="DZ">Algérie</option>
+                    <option value="MA">Maroc</option>
+                    <option value="DE">Allemagne</option>
+                    <option value="GB">Royaume-Uni</option>
+                    <option value="IT">Italie</option>
+                    <option value="ES">Espagne</option>
+                    <option value="Other">Autre pays</option>
+                  </select>
+                </div>
+
+              </fieldset>
+
+              <!-- SECTION 4 : DEMANDES SPÉCIALES -->
+              <fieldset class="form-fieldset">
+                <legend class="fieldset-legend">
+                  <i class="fas fa-star" aria-hidden="true"></i>
+                  Demandes spéciales (optionnel)
+                </legend>
+
+                <!-- Checkboxes pour options supplémentaires -->
+                <div class="options-grid">
+                  <label class="option-checkbox">
+                    <input type="checkbox" name="options" value="spa" class="checkbox-input">
+                    <span class="checkbox-custom" aria-hidden="true"></span>
+                    <span class="checkbox-label">
+                      <i class="fas fa-spa" aria-hidden="true"></i>
+                      Forfait Spa (+80 TND/pers.)
+                    </span>
+                  </label>
+                  <label class="option-checkbox">
+                    <input type="checkbox" name="options" value="transfer" class="checkbox-input">
+                    <span class="checkbox-custom" aria-hidden="true"></span>
+                    <span class="checkbox-label">
+                      <i class="fas fa-car" aria-hidden="true"></i>
+                      Transfert aéroport (+60 TND)
+                    </span>
+                  </label>
+                  <label class="option-checkbox">
+                    <input type="checkbox" name="options" value="excursion" class="checkbox-input">
+                    <span class="checkbox-custom" aria-hidden="true"></span>
+                    <span class="checkbox-label">
+                      <i class="fas fa-compass" aria-hidden="true"></i>
+                      Excursion Sahara (+45 TND/pers.)
+                    </span>
+                  </label>
+                  <label class="option-checkbox">
+                    <input type="checkbox" name="options" value="anniversary" class="checkbox-input">
+                    <span class="checkbox-custom" aria-hidden="true"></span>
+                    <span class="checkbox-label">
+                      <i class="fas fa-heart" aria-hidden="true"></i>
+                      Décoration romantique (+35 TND)
+                    </span>
+                  </label>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-message" class="form-label">Remarques ou demandes particulières</label>
+                  <!--
+                    <textarea> = zone de texte multi-lignes
+                    rows → nombre de lignes visibles
+                    maxlength → limite le nombre de caractères
+                  -->
+                  <textarea id="res-message"
+                            name="message"
+                            class="form-input form-textarea"
+                            rows="4"
+                            maxlength="500"
+                            placeholder="Ex : chambre en étage élevé, lit bébé, régime alimentaire particulier, occasion spéciale..."
+                            aria-describedby="message-count"></textarea>
+                  <span class="char-count" id="message-count" aria-live="polite">0 / 500 caractères</span>
+                </div>
+
+              </fieldset>
+
+              <!-- CONDITIONS GÉNÉRALES -->
+              <div class="form-group">
+                <label class="option-checkbox terms-checkbox">
+                  <input type="checkbox"
+                         id="res-terms"
+                         name="terms"
+                         class="checkbox-input"
+                         required
+                         aria-required="true"
+                         aria-describedby="terms-error">
+                  <span class="checkbox-custom" aria-hidden="true"></span>
+                  <span class="checkbox-label">
+                    J'accepte les <a href="#" class="terms-link">conditions générales de vente</a>
+                    et la <a href="#" class="terms-link">politique de confidentialité</a>
+                    <span class="required" aria-label="obligatoire">*</span>
+                  </span>
+                </label>
+                <span class="form-error" id="terms-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- BOUTON SOUMETTRE -->
+              <button type="submit" class="btn btn-primary btn-large btn-submit" id="submitBtn">
+                <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                Confirmer ma réservation
+              </button>
+
+              <p class="form-note">
+                <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                Paiement sécurisé · Annulation gratuite jusqu'à 48h avant l'arrivée · Confirmation par e-mail immédiate
+              </p>
+
+            </form>
+
+            <!-- MESSAGE DE SUCCÈS (caché par défaut, affiché par JS) -->
+            <div class="success-message" id="successMessage" hidden aria-live="assertive" role="status">
+              <div class="success-icon" aria-hidden="true"><i class="fas fa-check-circle"></i></div>
+              <h3>Réservation envoyée avec succès !</h3>
+              <p>Un e-mail de confirmation vous sera envoyé dans les prochaines minutes. Notre équipe vous contactera si nécessaire.</p>
+              <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
+            </div>
+
+          </div>
+
+          <!-- RÉSUMÉ / SIDEBAR -->
+          <aside class="reservation-summary" aria-label="Résumé de votre réservation">
+            <div class="summary-box">
+              <h3 class="summary-title">
+                <i class="fas fa-receipt" aria-hidden="true"></i>
+                Récapitulatif
+              </h3>
+
+              <!-- Résumé dynamique (mis à jour par JavaScript) -->
+              <div class="summary-details" id="summaryDetails">
+                <div class="summary-item">
+                  <span class="summary-label">Chambre</span>
+                  <span class="summary-value" id="sum-room">—</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Arrivée</span>
+                  <span class="summary-value" id="sum-checkin">—</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Départ</span>
+                  <span class="summary-value" id="sum-checkout">—</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Durée</span>
+                  <span class="summary-value" id="sum-nights">—</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Voyageurs</span>
+                  <span class="summary-value" id="sum-guests">—</span>
+                </div>
+                <div class="summary-divider" aria-hidden="true"></div>
+                <div class="summary-item summary-item--total">
+                  <span class="summary-label">Total estimé</span>
+                  <span class="summary-value summary-total" id="sum-total">—</span>
+                </div>
+              </div>
+
+              <!-- Avantages inclus -->
+              <div class="summary-benefits">
+                <h4 class="summary-benefits-title">Avantages inclus</h4>
+                <ul class="benefits-list">
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Meilleur tarif garanti</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Wi-Fi gratuit dans l'hôtel</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Accès piscine inclus</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Parking gratuit</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Annulation jusqu'à 48h</li>
+                </ul>
+              </div>
+
+            </div>
+
+            <!-- Bloc contact rapide -->
+            <div class="summary-contact">
+              <p class="summary-contact-title">Besoin d'aide ?</p>
+              <a href="tel:+21676123456" class="summary-phone">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                +216 76 123 456
+              </a>
+              <p class="summary-contact-hours">Disponible 24h/24 — 7j/7</p>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo"><span class="logo-icon">🌴</span><span class="footer-logo-text"><span>Palme Beach</span><small>Tozeur</small></span></a>
+          <p class="footer-description">Votre oasis de luxe au cœur du désert tunisien.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Liens rapides">
+          <h3 class="footer-nav-title">Navigation</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="chambres.html" class="footer-link">Chambres</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="reservation.html" class="footer-link">Réservation</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h3 class="footer-nav-title">Contact</h3>
+          <address class="footer-address">
+            <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Route de la Palmeraie, 2200 Tozeur</p>
+            <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+21676123456">+216 76 123 456</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2025 Hôtel Palme Beach Tozeur. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retourner en haut"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
+
+  <script>
+    // Menu hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    if (hamburger) hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); hamburger.setAttribute('aria-expanded', navLinks.classList.contains('active')); });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    const btop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => btop.classList.toggle('visible', window.scrollY > 400));
+    btop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Lire les paramètres URL (ex: ?chambre=desert)
+    const params = new URLSearchParams(window.location.search);
+    const roomParam = params.get('chambre');
+    if (roomParam) {
+      const roomSelect = document.getElementById('res-room');
+      if (roomSelect) roomSelect.value = roomParam;
+    }
+
+    // Dates min
+    const today = new Date().toISOString().split('T')[0];
+    const checkin = document.getElementById('res-checkin');
+    const checkout = document.getElementById('res-checkout');
+    if (checkin) { checkin.min = today; checkin.addEventListener('change', () => { checkout.min = checkin.value; updateSummary(); }); }
+    if (checkout) checkout.addEventListener('change', updateSummary);
+
+    const roomPrices = { oasis: 120, desert: 280, royal: 580 };
+    const roomNames = { oasis: 'Chambre Oasis', desert: 'Suite Désert', royal: 'Suite Palme Royal' };
+
+    function updateSummary() {
+      const ci = checkin.value;
+      const co = checkout.value;
+      const room = document.getElementById('res-room').value;
+      const adults = document.getElementById('res-adults').value;
+      const children = document.getElementById('res-children').value;
+
+      document.getElementById('sum-room').textContent = roomNames[room] || '—';
+      if (ci) document.getElementById('sum-checkin').textContent = new Date(ci).toLocaleDateString('fr-FR', {day:'2-digit',month:'long',year:'numeric'});
+      if (co) document.getElementById('sum-checkout').textContent = new Date(co).toLocaleDateString('fr-FR', {day:'2-digit',month:'long',year:'numeric'});
+
+      if (ci && co) {
+        const nights = Math.round((new Date(co) - new Date(ci)) / 86400000);
+        if (nights > 0) {
+          document.getElementById('sum-nights').textContent = nights + ' nuit' + (nights > 1 ? 's' : '');
+          document.getElementById('stayDuration').innerHTML = '<i class="fas fa-moon"></i> ' + nights + ' nuit' + (nights > 1 ? 's' : '');
+          if (room && roomPrices[room]) {
+            const total = nights * roomPrices[room];
+            document.getElementById('sum-total').textContent = total + ' TND';
+          }
+        }
+      }
+      document.getElementById('sum-guests').textContent = adults + ' adulte' + (adults > 1 ? 's' : '') + (children > 0 ? ' + ' + children + ' enfant' + (children > 1 ? 's' : '') : '');
+    }
+
+    document.getElementById('res-room').addEventListener('change', updateSummary);
+    document.getElementById('res-adults').addEventListener('change', updateSummary);
+    document.getElementById('res-children').addEventListener('change', updateSummary);
+
+    // Compteur textarea
+    const textarea = document.getElementById('res-message');
+    const counter = document.getElementById('message-count');
+    textarea.addEventListener('input', () => counter.textContent = textarea.value.length + ' / 500 caractères');
+
+    // Validation et soumission
+    document.getElementById('reservationForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      let valid = true;
+      const fields = [
+        { id: 'res-checkin', error: 'checkin-error', msg: 'Veuillez choisir une date d\'arrivée.' },
+        { id: 'res-checkout', error: 'checkout-error', msg: 'Veuillez choisir une date de départ.' },
+        { id: 'res-firstname', error: 'firstname-error', msg: 'Veuillez entrer votre prénom.' },
+        { id: 'res-lastname', error: 'lastname-error', msg: 'Veuillez entrer votre nom.' },
+        { id: 'res-email', error: 'email-error', msg: 'Veuillez entrer un e-mail valide.' },
+        { id: 'res-phone', error: 'phone-error', msg: 'Veuillez entrer votre téléphone.' },
+      ];
+      fields.forEach(f => {
+        const input = document.getElementById(f.id);
+        const errorEl = document.getElementById(f.error);
+        if (!input.value.trim()) { errorEl.textContent = f.msg; input.classList.add('input-error'); valid = false; }
+        else { errorEl.textContent = ''; input.classList.remove('input-error'); }
+      });
+      if (!document.getElementById('res-terms').checked) {
+        document.getElementById('terms-error').textContent = 'Veuillez accepter les conditions générales.';
+        valid = false;
+      } else {
+        document.getElementById('terms-error').textContent = '';
+      }
+      if (valid) {
+        this.hidden = true;
+        document.getElementById('successMessage').hidden = false;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    if (roomParam) updateSummary();
+  </script>
+  <!-- Connexion au backend -->
+  <script src="api.js"></script>
+
+</body>
+</html>
+</body>
+</html>

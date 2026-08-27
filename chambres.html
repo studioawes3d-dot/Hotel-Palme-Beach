@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chambres & Suites | Hôtel Palme Beach Tozeur</title>
+  <meta name="description" content="Découvrez nos chambres et suites luxueuses à l'Hôtel Palme Beach Tozeur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌴</span>
+        <span class="logo-text">
+          <span class="logo-name">Palme Beach</span>
+          <span class="logo-sub">Tozeur</span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="chambres.html" class="nav-link active" aria-current="page">Chambres</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="reservation.html" class="nav-link">Réservation</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="reservation.html" class="btn-reserve">Réserver</a>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="page-hero" style="background-image: url('images/img5.jpg');" aria-label="Nos chambres et suites">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content">
+        <p class="hero-badge"><i class="fas fa-bed" aria-hidden="true"></i> Hébergement 5 étoiles</p>
+        <h1 class="page-hero-title">Chambres <span class="hero-title-highlight">&amp; Suites</span></h1>
+        <p class="page-hero-subtitle">Chaque chambre est une invitation au voyage, entre raffinement contemporain et authenticité tunisienne</p>
+      </div>
+    </section>
+
+    <!-- FILTRES -->
+    <section class="filters-section">
+      <div class="container">
+        <div class="filters-bar">
+          <button class="filter-btn active" data-filter="all">Tout afficher</button>
+          <button class="filter-btn" data-filter="standard">Chambres Standard</button>
+          <button class="filter-btn" data-filter="suite">Suites</button>
+          <button class="filter-btn" data-filter="prestige">Prestige</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CHAMBRE 1 : OASIS ═══════════ -->
+    <section class="room-detail" id="oasis" data-category="standard">
+      <div class="container">
+        <div class="room-detail-grid">
+
+          <!-- GAUCHE : Photo -->
+          <div class="room-gallery">
+            <div class="gallery-main">
+              <img src="images/img1.jpg"
+                   alt="Chambre Oasis — vue sur le jardin et la palmeraie"
+                   class="gallery-main-img"
+                   id="oasis-main-img"
+                   loading="lazy">
+              <span class="gallery-badge">Standard</span>
+            </div>
+          </div>
+
+          <!-- DROITE : Infos -->
+          <div class="room-info">
+            <div class="room-info-header">
+              <div>
+                <p class="section-label">Chambre Standard</p>
+                <h2 class="room-info-title" id="oasis-title">Chambre Oasis</h2>
+              </div>
+              <div class="room-price-box">
+                <span class="room-price-amount">120</span>
+                <span class="room-price-unit">TND / nuit</span>
+              </div>
+            </div>
+
+            <div class="room-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span class="rating-value">4.8</span>
+              <span class="rating-count">(124 avis)</span>
+            </div>
+
+            <p class="room-info-desc">
+              La Chambre Oasis (35 m²) est une invitation à la sérénité. Décorée avec des briques ocres typiques de Tozeur, elle offre une vue apaisante sur le jardin et la palmeraie. Le lit king-size, la salle de bain en marbre et les attentions personnalisées font de chaque nuit une expérience mémorable.
+            </p>
+
+            <div class="room-specs">
+              <div class="room-spec-item"><i class="fas fa-expand-arrows-alt"></i><span>35 m²</span></div>
+              <div class="room-spec-item"><i class="fas fa-users"></i><span>2 personnes</span></div>
+              <div class="room-spec-item"><i class="fas fa-bed"></i><span>King-size</span></div>
+              <div class="room-spec-item"><i class="fas fa-eye"></i><span>Vue jardin</span></div>
+            </div>
+
+            <div class="room-amenities-detail">
+              <h3 class="amenities-title">Équipements inclus</h3>
+              <div class="amenities-grid">
+                <div class="amenity-item"><i class="fas fa-wifi"></i> Wi-Fi gratuit</div>
+                <div class="amenity-item"><i class="fas fa-snowflake"></i> Climatisation</div>
+                <div class="amenity-item"><i class="fas fa-tv"></i> Télévision 4K</div>
+                <div class="amenity-item"><i class="fas fa-bath"></i> Salle de bain marbre</div>
+                <div class="amenity-item"><i class="fas fa-tshirt"></i> Peignoirs &amp; chaussons</div>
+                <div class="amenity-item"><i class="fas fa-coffee"></i> Machine Nespresso</div>
+                <div class="amenity-item"><i class="fas fa-lock"></i> Coffre-fort</div>
+                <div class="amenity-item"><i class="fas fa-concierge-bell"></i> Room service 24h/24</div>
+              </div>
+            </div>
+
+            <div class="room-actions">
+              <a href="reservation.html?chambre=oasis" class="btn btn-primary btn-large">
+                <i class="fas fa-calendar-check"></i> Réserver cette chambre
+              </a>
+              <a href="contact.html" class="btn btn-outline btn-large">
+                <i class="fas fa-phone"></i> Nous contacter
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CHAMBRE 2 : SUITE DÉSERT ═══════════ -->
+    <section class="room-detail room-detail--alt" id="desert" data-category="suite">
+      <div class="container">
+        <div class="room-detail-grid room-detail-grid--reverse">
+
+          <!-- GAUCHE : Infos -->
+          <div class="room-info">
+            <div class="room-info-header">
+              <div>
+                <p class="section-label">Suite</p>
+                <h2 class="room-info-title" id="desert-title">Suite Désert</h2>
+              </div>
+              <div class="room-price-box room-price-box--featured">
+                <span class="room-price-amount">280</span>
+                <span class="room-price-unit">TND / nuit</span>
+              </div>
+            </div>
+
+            <div class="room-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span class="rating-value">4.9</span>
+              <span class="rating-count">(89 avis)</span>
+            </div>
+
+            <p class="room-info-desc">
+              La Suite Désert (65 m²) vous transporte au cœur de l'authenticité saharienne. Avec sa terrasse panoramique surplombant les dunes, son salon privatif et sa baignoire balnéo taillée dans la pierre, cette suite est l'équilibre parfait entre luxe et poésie du désert.
+            </p>
+
+            <div class="room-specs">
+              <div class="room-spec-item"><i class="fas fa-expand-arrows-alt"></i><span>65 m²</span></div>
+              <div class="room-spec-item"><i class="fas fa-users"></i><span>2 personnes</span></div>
+              <div class="room-spec-item"><i class="fas fa-hot-tub"></i><span>Balnéo</span></div>
+              <div class="room-spec-item"><i class="fas fa-eye"></i><span>Vue désert</span></div>
+            </div>
+
+            <div class="room-amenities-detail">
+              <h3 class="amenities-title">Équipements inclus</h3>
+              <div class="amenities-grid">
+                <div class="amenity-item"><i class="fas fa-wifi"></i> Wi-Fi fibre optique</div>
+                <div class="amenity-item"><i class="fas fa-hot-tub"></i> Baignoire balnéo</div>
+                <div class="amenity-item"><i class="fas fa-couch"></i> Salon privatif</div>
+                <div class="amenity-item"><i class="fas fa-door-open"></i> Terrasse privée</div>
+                <div class="amenity-item"><i class="fas fa-concierge-bell"></i> Majordome attitré</div>
+                <div class="amenity-item"><i class="fas fa-wine-glass"></i> Minibar premium</div>
+                <div class="amenity-item"><i class="fas fa-headphones"></i> Système audio</div>
+                <div class="amenity-item"><i class="fas fa-spa"></i> Accès spa privilégié</div>
+              </div>
+            </div>
+
+            <div class="room-actions">
+              <a href="reservation.html?chambre=desert" class="btn btn-primary btn-large">
+                <i class="fas fa-calendar-check"></i> Réserver cette suite
+              </a>
+              <a href="contact.html" class="btn btn-outline btn-large">
+                <i class="fas fa-phone"></i> Nous contacter
+              </a>
+            </div>
+          </div>
+
+          <!-- DROITE : Photo -->
+          <div class="room-gallery">
+            <div class="gallery-main">
+              <img src="images/img9.jpg"
+                   alt="Suite Désert — terrasse panoramique avec vue sur les dunes"
+                   class="gallery-main-img"
+                   id="desert-main-img"
+                   loading="lazy">
+              <span class="gallery-badge gallery-badge--featured">Suite ⭐</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CHAMBRE 3 : SUITE PALME ROYAL ═══════════ -->
+    <section class="room-detail" id="royal" data-category="prestige">
+      <div class="container">
+        <div class="room-detail-grid">
+
+          <!-- GAUCHE : Photo -->
+          <div class="room-gallery">
+            <div class="gallery-main">
+              <img src="images/img2.jpg"
+                   alt="Suite Palme Royal — salon luxueux avec piscine privée"
+                   class="gallery-main-img"
+                   id="royal-main-img"
+                   loading="lazy">
+              <span class="gallery-badge gallery-badge--premium">Présidentielle 👑</span>
+            </div>
+          </div>
+
+          <!-- DROITE : Infos -->
+          <div class="room-info">
+            <div class="room-info-header">
+              <div>
+                <p class="section-label">Suite Présidentielle</p>
+                <h2 class="room-info-title" id="royal-title">Suite Palme Royal</h2>
+              </div>
+              <div class="room-price-box room-price-box--premium">
+                <span class="room-price-amount">580</span>
+                <span class="room-price-unit">TND / nuit</span>
+              </div>
+            </div>
+
+            <div class="room-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span class="rating-value">5.0</span>
+              <span class="rating-count">(42 avis)</span>
+            </div>
+
+            <p class="room-info-desc">
+              L'expérience absolue du luxe saharien. La Suite Palme Royal (150 m²) est une villa privée avec piscine personnelle, rooftop panoramique, cuisine équipée et équipe dédiée. Chaque détail est pensé pour vous offrir un séjour d'exception unique au monde.
+            </p>
+
+            <div class="room-specs">
+              <div class="room-spec-item"><i class="fas fa-expand-arrows-alt"></i><span>150 m²</span></div>
+              <div class="room-spec-item"><i class="fas fa-users"></i><span>4 personnes</span></div>
+              <div class="room-spec-item"><i class="fas fa-swimming-pool"></i><span>Piscine privée</span></div>
+              <div class="room-spec-item"><i class="fas fa-eye"></i><span>Vue 360°</span></div>
+            </div>
+
+            <div class="room-amenities-detail">
+              <h3 class="amenities-title">Services exclusifs</h3>
+              <div class="amenities-grid">
+                <div class="amenity-item"><i class="fas fa-swimming-pool"></i> Piscine privée chauffée</div>
+                <div class="amenity-item"><i class="fas fa-spa"></i> Spa &amp; hammam privatifs</div>
+                <div class="amenity-item"><i class="fas fa-car"></i> Transfert aéroport inclus</div>
+                <div class="amenity-item"><i class="fas fa-user-tie"></i> Butler personnel 24h/24</div>
+                <div class="amenity-item"><i class="fas fa-utensils"></i> Chef privé sur demande</div>
+                <div class="amenity-item"><i class="fas fa-glass-cheers"></i> Cave à vins</div>
+                <div class="amenity-item"><i class="fas fa-helicopter"></i> Excursion héliportée</div>
+                <div class="amenity-item"><i class="fas fa-crown"></i> Accès VIP tous services</div>
+              </div>
+            </div>
+
+            <div class="room-actions">
+              <a href="reservation.html?chambre=royal" class="btn btn-primary btn-large">
+                <i class="fas fa-calendar-check"></i> Réserver cette suite
+              </a>
+              <a href="contact.html" class="btn btn-outline btn-large">
+                <i class="fas fa-phone"></i> Demande personnalisée
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLEAU COMPARATIF -->
+    <section class="comparison-section" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Comparatif</p>
+          <h2 class="section-title" id="compare-title">Choisir votre hébergement</h2>
+        </div>
+        <div class="table-wrapper">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Équipements</th>
+                <th scope="col">Chambre Oasis<br><small>120 TND/nuit</small></th>
+                <th scope="col" class="featured-col">Suite Désert<br><small>280 TND/nuit</small></th>
+                <th scope="col">Suite Palme Royal<br><small>580 TND/nuit</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Superficie</td>
+                <td>35 m²</td>
+                <td class="featured-col">65 m²</td>
+                <td>150 m²</td>
+              </tr>
+              <tr>
+                <td>Wi-Fi gratuit</td>
+                <td><i class="fas fa-check check-yes"></i></td>
+                <td class="featured-col"><i class="fas fa-check check-yes"></i></td>
+                <td><i class="fas fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Terrasse privée</td>
+                <td><i class="fas fa-times check-no"></i></td>
+                <td class="featured-col"><i class="fas fa-check check-yes"></i></td>
+                <td><i class="fas fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Baignoire balnéo</td>
+                <td><i class="fas fa-times check-no"></i></td>
+                <td class="featured-col"><i class="fas fa-check check-yes"></i></td>
+                <td><i class="fas fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Piscine privée</td>
+                <td><i class="fas fa-times check-no"></i></td>
+                <td class="featured-col"><i class="fas fa-times check-no"></i></td>
+                <td><i class="fas fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Butler personnel</td>
+                <td><i class="fas fa-times check-no"></i></td>
+                <td class="featured-col"><i class="fas fa-check check-yes"></i></td>
+                <td><i class="fas fa-check check-yes"></i></td>
+              </tr>
+              <tr>
+                <td>Accès spa</td>
+                <td>Payant</td>
+                <td class="featured-col">Privilégié</td>
+                <td>Privatif illimité</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="logo-icon">🌴</span>
+            <span class="footer-logo-text"><span>Palme Beach</span><small>Tozeur</small></span>
+          </a>
+          <p class="footer-description">Votre oasis de luxe au cœur du désert tunisien.</p>
+          <div class="social-links" aria-label="Nos réseaux sociaux">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Liens rapides">
+          <h3 class="footer-nav-title">Navigation</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="chambres.html" class="footer-link">Chambres &amp; Suites</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="reservation.html" class="footer-link">Réservation</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h3 class="footer-nav-title">Contact</h3>
+          <address class="footer-address">
+            <p><i class="fas fa-map-marker-alt"></i> Route de la Palmeraie, 2200 Tozeur</p>
+            <p><i class="fas fa-phone"></i> <a href="tel:+21676123456">+216 76 123 456</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:contact@palmebeachtozeur.tn">contact@palmebeachtozeur.tn</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2025 Hôtel Palme Beach Tozeur. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retourner en haut">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script>
+    // Navigation hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.querySelector('.nav-links');
+    if (hamburger) {
+      hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', navLinks.classList.contains('active'));
+      });
+    }
+
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Retour en haut
+    const btop = document.getElementById('backToTop');
+    if (btop) {
+      window.addEventListener('scroll', () => btop.classList.toggle('visible', window.scrollY > 400));
+      btop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
+
+    // Afficher toutes les chambres au démarrage
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.room-detail').forEach(room => {
+        room.style.display = 'block';
+        room.style.visibility = 'visible';
+        room.style.opacity = '1';
+      });
+    });
+
+    // Filtres
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        this.classList.add('active');
+        this.setAttribute('aria-pressed', 'true');
+        const filter = this.dataset.filter;
+        document.querySelectorAll('.room-detail').forEach(room => {
+          room.style.display = (filter === 'all' || room.dataset.category === filter) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

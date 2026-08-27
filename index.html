@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<!--
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║         HÔTEL PALME BEACH TOZEUR — PAGE D'ACCUEIL               ║
+  ║         Fichier : index.html                                     ║
+  ║         Auteur  : débutant full-stack                            ║
+  ╚══════════════════════════════════════════════════════════════════╝
+
+  QU'EST-CE QUE <!DOCTYPE html> ?
+  ─────────────────────────────────
+  C'est la PREMIÈRE ligne de TOUT fichier HTML.
+  Elle dit au navigateur : "Ce fichier utilise HTML5 (la version moderne)."
+  Sans elle, le navigateur peut mal afficher ta page.
+-->
+
+<!--
+  LA BALISE <html> :
+  ──────────────────
+  Tout ton site est contenu ENTRE <html> et </html>.
+  lang="fr" → dit aux moteurs de recherche et aux lecteurs d'écran
+              que la page est en FRANÇAIS. Très important pour le SEO
+              et l'accessibilité !
+-->
+<html lang="fr">
+
+<!--
+  LA BALISE <head> :
+  ──────────────────
+  Le <head> contient des INFORMATIONS sur la page.
+  L'utilisateur ne voit PAS le contenu du <head> directement.
+  C'est comme les "coulisses" de ta page.
+-->
+
+<head>
+
+  <!--
+    charset="UTF-8" :
+    Permet d'afficher les caractères spéciaux français :
+    é, è, à, ç, ô, ù, etc.
+    TOUJOURS mettre cette ligne en premier dans le <head> !
+  -->
+  <meta charset="UTF-8">
+
+  <!--
+    viewport :
+    Rend la page RESPONSIVE (s'adapte aux mobiles et tablettes).
+    - width=device-width : la largeur = la largeur de l'écran
+    - initial-scale=1.0  : zoom initial = 100%
+    OBLIGATOIRE pour les sites modernes.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--
+    ══════════════════════════════════
+    BALISES SEO (référencement Google)
+    ══════════════════════════════════
+    Ces balises aident Google à comprendre et référencer ta page.
+  -->
+
+  <!-- Le TITRE qui apparaît dans l'onglet du navigateur et dans Google -->
+  <title>Hôtel Palme Beach Tozeur | Luxe & Désert en Tunisie</title>
+
+  <!--
+    meta description :
+    La phrase qui apparaît sous le titre dans les résultats Google.
+    Maximum 160 caractères. Doit donner envie de cliquer !
+  -->
+  <meta name="description"
+    content="Hôtel Palme Beach Tozeur — Vivez une expérience unique au cœur de la palmeraie de Tozeur. Chambres luxueuses, spa, piscine et restaurant gastronomique. Réservez maintenant.">
+
+  <!-- Mots-clés (moins important aujourd'hui, mais bonne pratique) -->
+  <meta name="keywords"
+    content="hôtel Tozeur, hôtel Tunisie désert, palmeraie Tozeur, séjour Sahara, spa Tozeur, Palme Beach">
+
+  <!-- Auteur du site -->
+  <meta name="author" content="Hôtel Palme Beach Tozeur">
+
+  <!--
+    Open Graph :
+    Ce sont les infos qui apparaissent quand on PARTAGE ton lien
+    sur Facebook, WhatsApp, LinkedIn, etc.
+    og:title    → le titre affiché
+    og:description → la description affichée
+    og:image    → la photo affichée (met une VRAIE URL d'image)
+    og:url      → l'adresse de ta page
+  -->
+  <meta property="og:title" content="Hôtel Palme Beach Tozeur | Luxe & Désert">
+  <meta property="og:description"
+    content="Vivez une expérience unique au cœur de la palmeraie de Tozeur. Chambres luxueuses, spa, piscine et restaurant gastronomique.">
+  <meta property="og:image" content="assets/images/hero-hotel.jpg">
+  <meta property="og:url" content="https://www.palmebeachtozeur.tn">
+  <meta property="og:type" content="website">
+
+  <!--
+    ══════════════════════
+    FAVICON
+    ══════════════════════
+    La petite icône dans l'onglet du navigateur.
+    Place le fichier favicon.ico dans le dossier racine de ton projet.
+  -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+
+  <!--
+    ══════════════════════════
+    FONTS GOOGLE (typographie)
+    ══════════════════════════
+    On importe deux polices élégantes pour l'hôtel :
+    - "Cormorant Garamond" : police luxueuse pour les titres
+    - "Jost" : police claire et moderne pour le texte courant
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!--
+    FONT AWESOME :
+    Librairie d'icônes (étoiles, téléphone, enveloppe, etc.)
+    On l'utilise partout sur le site.
+  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!--
+    ══════════════════════════════
+    LIEN VERS LA FEUILLE DE STYLE
+    ══════════════════════════════
+    C'est ici qu'on relie le fichier CSS principal à cette page HTML.
+    rel="stylesheet" → dit au navigateur que c'est un fichier CSS
+    href="css/style.css" → le chemin vers le fichier CSS
+    ÉTAPE 2 : On créera ce fichier CSS !
+  -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<!--
+  LA BALISE <body> :
+  ──────────────────
+  Tout ce que l'utilisateur VOIT sur la page est ici.
+  C'est la "scène" de ton site.
+-->
+
+<body>
+
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║                    BARRE DE NAVIGATION                   ║
+    ╚══════════════════════════════════════════════════════════╝
+
+    <header> = l'en-tête du site. Contient le logo + menu de navigation.
+    role="banner" → accessibilité : dit aux lecteurs d'écran que c'est l'en-tête principal
+    id="navbar" → permet au JavaScript de le sélectionner pour l'animation de scroll
+  -->
+  <header class="navbar" id="navbar" role="banner">
+
+    <!--
+      <nav> = zone de NAVIGATION.
+      aria-label = description pour les lecteurs d'écran (accessibilité)
+    -->
+    <nav class="nav-container" aria-label="Navigation principale">
+
+      <!--
+        LE LOGO :
+        <a href="index.html"> → cliquable, ramène à l'accueil
+        <span> → permet de styliser différemment les mots du logo
+      -->
+      <a href="index.html" class="logo" aria-label="Hôtel Palme Beach Tozeur - Accueil">
+        <span class="logo-icon">🌴</span>
+        <span class="logo-text">
+          <span class="logo-name">Palme Beach</span>
+          <span class="logo-sub">Tozeur</span>
+        </span>
+      </a>
+
+      <!--
+        LE MENU DE NAVIGATION :
+        <ul> = liste non-ordonnée (unordered list)
+        <li> = élément de liste (list item)
+        <a> = lien (anchor)
+
+        class="active" → sur la page courante, pour qu'elle soit surlignée
+        aria-current="page" → accessibilité : dit "vous êtes sur cette page"
+      -->
+      <ul class="nav-links" role="list">
+        <li>
+          <a href="index.html" class="nav-link active" aria-current="page">
+            Accueil
+          </a>
+        </li>
+        <li>
+          <a href="chambres.html" class="nav-link">
+            Chambres
+          </a>
+        </li>
+        <li>
+          <a href="services.html" class="nav-link">
+            Services
+          </a>
+        </li>
+        <li>
+          <a href="reservation.html" class="nav-link">
+            Réservation
+          </a>
+        </li>
+        <li>
+          <a href="contact.html" class="nav-link">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+      <!--
+        BOUTON RÉSERVER (call-to-action) :
+        class="btn-reserve" → bouton mis en valeur dans le menu
+      -->
+      <a href="reservation.html" class="btn-reserve" aria-label="Réserver votre chambre">
+        Réserver
+      </a>
+
+      <!--
+        BOUTON HAMBURGER (pour mobile) :
+        Visible seulement sur les petits écrans.
+        aria-label → accessibilité
+        aria-expanded → dit si le menu est ouvert ou fermé
+        aria-controls → relie ce bouton au menu qu'il contrôle
+      -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false"
+        aria-controls="nav-links">
+        <!--
+          Les 3 traits du hamburger.
+          <span> sont des éléments inline qu'on transforme en traits CSS.
+        -->
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║                    SECTION HÉRO (HERO)                   ║
+    ╚══════════════════════════════════════════════════════════╝
+
+    La section héro est la GRANDE image d'accueil avec le titre.
+    C'est la PREMIÈRE chose que voit le visiteur.
+    Elle doit être IMPRESSIONNANTE et donner envie de rester.
+
+    <main> = le contenu PRINCIPAL de la page (important pour SEO et accessibilité)
+    On ne doit avoir qu'UN SEUL <main> par page.
+  -->
+  <main id="main-content">
+
+    <!--
+      role="img" + aria-label → accessibilité :
+      dit aux lecteurs d'écran ce que montre l'image de fond
+    -->
+    <section class="hero" id="accueil" role="img"
+      aria-label="Vue panoramique de l'hôtel Palme Beach Tozeur au coucher du soleil">
+
+      <!-- Overlay sombre pour que le texte soit lisible sur la photo -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Le contenu textuel du héro -->
+      <div class="hero-content"> style="padding-top: 60px;">
+          <p class="hero-badge"></p>
+
+        <!--
+          BADGE au-dessus du titre :
+          Petit texte décoratif pour donner une info rapide.
+        -->
+        <p class="hero-badge">
+          <i class="fas fa-star" aria-hidden="true"></i>
+          Établissement 5 étoiles — Tozeur, Tunisie
+        </p>
+
+        <!--
+          LE TITRE PRINCIPAL :
+          <h1> = le titre le plus important de la page.
+          Il ne doit y avoir qu'UN SEUL <h1> par page (règle SEO).
+          C'est le premier titre que Google lit.
+        -->
+        <h1 class="hero-title">
+          L'Oasis de
+          <span class="hero-title-highlight">Luxe</span>
+          au Cœur du Désert
+        </h1>
+
+        <!--
+          SOUS-TITRE :
+          <p> = paragraphe. Pour tout texte courant.
+        -->
+        <p class="hero-subtitle">
+          Découvrez une hospitalité d'exception au bord de la palmeraie de Tozeur.
+          Spa, gastronomie et chambres raffinées vous attendent.
+        </p>
+
+        <!--
+          LES BOUTONS D'ACTION (call-to-action) :
+          On en a deux :
+          1. Principal (réserver) → bouton plein
+          2. Secondaire (découvrir) → bouton transparent (outline)
+        -->
+        <div class="hero-actions">
+          <a href="reservation.html" class="btn btn-primary">
+            <i class="fas fa-calendar-check" aria-hidden="true"></i>
+            Réserver maintenant
+          </a>
+          <a href="chambres.html" class="btn btn-outline">
+            <i class="fas fa-bed" aria-hidden="true"></i>
+            Découvrir nos chambres
+          </a>
+        </div>
+
+      </div>
+
+      <!--
+        INDICATEUR DE SCROLL :
+        La petite flèche animée en bas qui dit "scrollez vers le bas".
+        aria-hidden="true" → pas utile pour les lecteurs d'écran
+      -->
+      <div class="scroll-indicator" aria-hidden="true">
+                <div class="scroll-arrow">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║               SECTION CHIFFRES CLÉS                     ║
+      ╚══════════════════════════════════════════════════════════╝
+
+      Bande horizontale avec des statistiques de l'hôtel.
+      Crée de la CONFIANCE chez le visiteur.
+    -->
+    <section class="stats-section" aria-label="Chiffres clés de l'hôtel">
+
+      <!--
+        <div class="container"> :
+        On utilise TOUJOURS un container pour centrer le contenu
+        et limiter sa largeur maximale (généralement 1200px).
+        C'est une bonne pratique CSS.
+      -->
+      <div class="container">
+
+        <!--
+          GRILLE DE STATISTIQUES :
+          On utilise une div avec class="stats-grid" qu'on va
+          mettre en "display: grid" dans le CSS.
+        -->
+        <div class="stats-grid">
+
+          <!-- Chaque stat = une carte -->
+          <div class="stat-card">
+            <!--
+              aria-hidden="true" sur les icônes décoratives :
+              Les lecteurs d'écran n'ont pas besoin de lire "étoile étoile étoile"
+            -->
+            <i class="fas fa-hotel stat-icon" aria-hidden="true"></i>
+            <!--
+              data-target="45" :
+              Attribut personnalisé utilisé par JavaScript
+              pour l'animation du compteur (0 → 45)
+            -->
+            <span class="stat-number" data-target="45">0</span>
+            <span class="stat-label">Chambres &amp; Suites</span>
+          </div>
+
+          <div class="stat-card">
+            <i class="fas fa-spa stat-icon" aria-hidden="true"></i>
+            <span class="stat-number" data-target="15">0</span>
+            <span class="stat-label">Années d'excellence</span>
+          </div>
+
+          <div class="stat-card">
+            <i class="fas fa-star stat-icon" aria-hidden="true"></i>
+            <span class="stat-number" data-target="98">0</span>
+            <span class="stat-suffix">%</span>
+            <span class="stat-label">Clients satisfaits</span>
+          </div>
+
+          <div class="stat-card">
+            <i class="fas fa-utensils stat-icon" aria-hidden="true"></i>
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Restaurants &amp; Bars</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║              SECTION "À PROPOS" / PRÉSENTATION           ║
+      ╚══════════════════════════════════════════════════════════╝
+
+      Présentation de l'hôtel avec texte + image côte à côte.
+    -->
+    <section class="about-section" id="apropos" aria-labelledby="about-title">
+
+      <div class="container">
+        <div class="about-grid">
+
+          <!--
+            COLONNE TEXTE (gauche)
+          -->
+          <div class="about-text">
+
+            <!--
+              LABEL DE SECTION :
+              Petit texte en majuscules avant le titre de section.
+              Donne du rythme visuel à la page.
+            -->
+            <p class="section-label">Notre histoire</p>
+
+            <!--
+              <h2> = Titre de niveau 2.
+              Les sous-titres de sections utilisent <h2>.
+              id="about-title" relie ce titre à aria-labelledby de la section.
+            -->
+            <h2 class="section-title" id="about-title">
+              Un refuge de luxe dans la palmeraie de Tozeur
+            </h2>
+
+            <p class="about-description">
+              Niché au cœur de la célèbre palmeraie de Tozeur, l'Hôtel Palme Beach
+              vous accueille dans un cadre d'exception alliant architecture traditionnelle
+              tunisienne et confort contemporain.
+            </p>
+
+            <p class="about-description">
+              Depuis 2009, notre établissement cinq étoiles offre à ses hôtes une
+              immersion unique entre dunes de sable dorées et jardins luxuriants,
+              à seulement quelques minutes du désert du Sahara.
+            </p>
+
+            <!--
+              LISTE DE POINTS FORTS :
+              <ul> = liste à puces
+              On utilise des icônes Font Awesome au lieu des puces classiques.
+            -->
+            <ul class="about-features" aria-label="Caractéristiques de l'hôtel">
+              <li class="about-feature">
+                <i class="fas fa-check-circle feature-icon" aria-hidden="true"></i>
+                <span>Architecture traditionnelle en briques de Tozeur</span>
+              </li>
+              <li class="about-feature">
+                <i class="fas fa-check-circle feature-icon" aria-hidden="true"></i>
+                <span>Vue panoramique sur la palmeraie et le désert</span>
+              </li>
+              <li class="about-feature">
+                <i class="fas fa-check-circle feature-icon" aria-hidden="true"></i>
+                <span>Service personnalisé 24h/24 et 7j/7</span>
+              </li>
+              <li class="about-feature">
+                <i class="fas fa-check-circle feature-icon" aria-hidden="true"></i>
+                <span>Labellisé éco-responsable depuis 2018</span>
+              </li>
+            </ul>
+
+            <a href="services.html" class="btn btn-primary">
+              <i class="fas fa-compass" aria-hidden="true"></i>
+              Découvrir nos services
+            </a>
+
+          </div>
+
+          <!--
+            COLONNE IMAGE (droite)
+          -->
+<div class="about-images">
+
+  <div class="images-mosaic">
+
+    <figure class="mosaic-img mosaic-img--large">
+      <img src="images/img6.jpg"
+           alt="Façade de l'hôtel Palme Beach"
+           loading="lazy"
+           width="400" height="500">
+    </figure>
+
+    <figure class="mosaic-img mosaic-img--small-top">
+      <img src="images/img4.jpg"
+           alt="Intérieur suite luxueuse"
+           loading="lazy"
+           width="250" height="200">
+    </figure>
+
+    <figure class="mosaic-img mosaic-img--small-bottom">
+      <img src="images/img5.jpg"
+           alt="Suite luxueuse"
+           loading="lazy"
+           width="250" height="200">
+    </figure>
+
+  </div>
+
+</div>
+  <!-- BADGE AWARD -->
+  <div class="award-badge" aria-label="Prix du meilleur hôtel de Tozeur 2024">
+    <i class="fas fa-award" aria-hidden="true"></i>
+    <span class="award-text">Meilleur Hôtel<br>Tozeur 2026</span>
+  </div>
+
+</div>
+
+</div>
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║              SECTION CHAMBRES (APERÇU)                   ║
+      ╚══════════════════════════════════════════════════════════╝
+
+      On montre 3 chambres en avant-première avec un lien vers
+      la page chambres.html complète.
+    -->
+    <section class="rooms-preview" id="chambres" aria-labelledby="rooms-title">
+
+      <div class="container">
+
+        <!-- EN-TÊTE DE SECTION : label + titre + description -->
+        <div class="section-header">
+          <p class="section-label">Hébergement</p>
+          <h2 class="section-title" id="rooms-title">Nos Chambres &amp; Suites</h2>
+          <p class="section-description">
+            Du confort standard à la suite présidentielle, chaque espace est conçu
+            pour vous offrir un séjour inoubliable au cœur du désert tunisien.
+          </p>
+        </div>
+
+        <!--
+          GRILLE DE CHAMBRES :
+          3 cartes côte à côte sur desktop, empilées sur mobile.
+          CSS Grid s'en occupera dans style.css.
+        -->
+        <div class="rooms-grid">
+
+          <!--
+            ═══════════════════════════════
+            CARTE CHAMBRE 1 : Standard
+            ═══════════════════════════════
+
+            <article> = contenu autonome et réutilisable.
+            Chaque chambre est un "article" indépendant.
+          -->
+          <article class="room-card" aria-label="Chambre Standard Oasis">
+
+            <!-- Image de la chambre -->
+            <div class="room-card__image-wrapper">
+              <img src="images/img7.jpg"
+                alt="Chambre Standard Oasis : lit king-size avec décoration sable et blanc, vue jardin"
+                class="room-card__image" loading="lazy" width="400" height="280">
+
+              <!-- Badge de catégorie superposé sur l'image -->
+              <span class="room-card__badge">Standard</span>
+
+              <!-- Icône favoris -->
+              <button class="room-card__wishlist" aria-label="Ajouter Chambre Oasis aux favoris" aria-pressed="false">
+                <i class="far fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <!-- Informations de la chambre -->
+            <div class="room-card__body">
+
+              <div class="room-card__header">
+                <h3 class="room-card__title">Chambre Oasis</h3>
+                <!-- PRIX -->
+                <div class="room-card__price" aria-label="À partir de 120 dinars par nuit">
+                  <span class="price-amount">120</span>
+                  <span class="price-currency">TND</span>
+                  <span class="price-per">/nuit</span>
+                </div>
+              </div>
+
+              <!-- NOTE / ÉTOILES -->
+              <div class="room-card__rating" aria-label="Note : 4,8 sur 5">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star-half-alt" aria-hidden="true"></i>
+                <span class="rating-value">4.8</span>
+                <span class="rating-count">(124 avis)</span>
+              </div>
+
+              <p class="room-card__description">
+                Chambre de 35 m² avec vue sur le jardin et la palmeraie.
+                Décoration en briques de Tozeur, climatisation et Wi-Fi inclus.
+              </p>
+
+              <!--
+                ÉQUIPEMENTS :
+                Petites icônes représentant les équipements disponibles.
+                <dl> = definition list (liste de définitions)
+                <dt> = terme, <dd> = description.
+                Ici on utilise <ul> simple avec icônes pour plus de clarté.
+              -->
+              <ul class="room-card__amenities" aria-label="Équipements de la chambre">
+                <li>
+                  <i class="fas fa-wifi" aria-hidden="true"></i>
+                  <span>Wi-Fi</span>
+                </li>
+                <li>
+                  <i class="fas fa-snowflake" aria-hidden="true"></i>
+                  <span>Clim.</span>
+                </li>
+                <li>
+                  <i class="fas fa-tv" aria-hidden="true"></i>
+                  <span>TV 4K</span>
+                </li>
+                <li>
+                  <i class="fas fa-bath" aria-hidden="true"></i>
+                  <span>Bain</span>
+                </li>
+              </ul>
+
+              <!-- BOUTONS D'ACTION -->
+              <div class="room-card__actions">
+                <a href="chambres.html#oasis" class="btn btn-outline btn-sm">
+                  Voir détails
+                </a>
+                <a href="reservation.html?chambre=oasis" class="btn btn-primary btn-sm">
+                  Réserver
+                </a>
+              </div>
+            </article>
+          <!--
+            ══════════════════════════════
+             CARTE CHAMBRE 2 : Supérieure
+            ═══════════════════════════════
+         -->
+          <article class="room-card room-card--featured" aria-label="Suite Désert — chambre mise en avant">
+
+            <div class="room-card__image-wrapper">
+              <img src="images/img9.jpg" alt="Suite Désert : grand espace avec terrasse privée et vue sur les dunes"
+                class="room-card__image" loading="lazy" width="400" height="280">
+              <span class="room-card__badge room-card__badge--featured">Suite</span>
+              <span class="room-card__popular">⭐ Populaire</span>
+              <button class="room-card__wishlist" aria-label="Ajouter Suite Désert aux favoris" aria-pressed="false">
+                <i class="far fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="room-card__body">
+              <div class="room-card__header">
+                <h3 class="room-card__title">Suite Désert</h3>
+                <div class="room-card__price" aria-label="À partir de 280 dinars par nuit">
+                  <span class="price-amount">280</span>
+                  <span class="price-currency">TND</span>
+                  <span class="price-per">/nuit</span>
+                </div>
+              </div>
+
+              <div class="room-card__rating" aria-label="Note : 4,9 sur 5">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <span class="rating-value">4.9</span>
+                <span class="rating-count">(89 avis)</span>
+              </div>
+
+              <p class="room-card__description">
+                Suite de 65 m² avec terrasse privée surplombant les dunes.
+                Baignoire balnéo, salon privatif et service en chambre inclus.
+              </p>
+
+              <ul class="room-card__amenities" aria-label="Équipements de la suite">
+                <li><i class="fas fa-wifi" aria-hidden="true"></i><span>Wi-Fi</span></li>
+                <li><i class="fas fa-hot-tub" aria-hidden="true"></i><span>Balnéo</span></li>
+                <li><i class="fas fa-couch" aria-hidden="true"></i><span>Salon</span></li>
+                <li><i class="fas fa-concierge-bell" aria-hidden="true"></i><span>Service</span></li>
+              </ul>
+
+              <div class="room-card__actions">
+                <a href="chambres.html#desert" class="btn btn-outline btn-sm">
+                  Voir détails
+                </a>
+                <a href="reservation.html?chambre=desert" class="btn btn-primary btn-sm">
+                  Réserver
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!--
+            ═══════════════════════════════
+            CARTE CHAMBRE 3 : Présidentielle
+            ═══════════════════════════════
+          -->
+          <article class="room-card" aria-label="Suite Présidentielle Palme Royal">
+
+            <div class="room-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80"
+                alt="Suite Présidentielle Palme Royal : salon luxueux avec piscine privée" class="room-card__image"
+                loading="lazy" width="400" height="280">
+              <span class="room-card__badge room-card__badge--premium">Présidentielle</span>
+              <button class="room-card__wishlist" aria-label="Ajouter Suite Palme Royal aux favoris"
+                aria-pressed="false">
+                <i class="far fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="room-card__body">
+              <div class="room-card__header">
+                <h3 class="room-card__title">Suite Palme Royal</h3>
+                <div class="room-card__price" aria-label="À partir de 580 dinars par nuit">
+                  <span class="price-amount">580</span>
+                  <span class="price-currency">TND</span>
+                  <span class="price-per">/nuit</span>
+                </div>
+              </div>
+
+              <div class="room-card__rating" aria-label="Note : 5 sur 5">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <i class="fas fa-star" aria-hidden="true"></i>
+                <span class="rating-value">5.0</span>
+                <span class="rating-count">(42 avis)</span>
+              </div>
+
+              <p class="room-card__description">
+                Villa privée de 150 m² avec piscine, rooftop et accès spa illimité.
+                L'expérience ultime du luxe au cœur du désert tunisien.
+              </p>
+
+              <ul class="room-card__amenities" aria-label="Équipements de la villa">
+                <li><i class="fas fa-swimming-pool" aria-hidden="true"></i><span>Piscine</span></li>
+                <li><i class="fas fa-spa" aria-hidden="true"></i><span>Spa</span></li>
+                <li><i class="fas fa-car" aria-hidden="true"></i><span>Transfert</span></li>
+                <li><i class="fas fa-concierge-bell" aria-hidden="true"></i><span>Butler</span></li>
+              </ul>
+
+              <div class="room-card__actions">
+                <a href="chambres.html#royal" class="btn btn-outline btn-sm">
+                  Voir détails
+                </a>
+                <a href="reservation.html?chambre=royal" class="btn btn-primary btn-sm">
+                  Réserver
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- LIEN VERS TOUTES LES CHAMBRES -->
+        <div class="section-cta">
+          <a href="chambres.html" class="btn btn-outline btn-large">
+            <i class="fas fa-th-large" aria-hidden="true"></i>
+            Voir toutes nos chambres
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║              SECTION SERVICES (APERÇU)                   ║
+      ╚══════════════════════════════════════════════════════════╝
+
+      3 services phares : Spa, Restaurant, Piscine
+    -->
+    <section class="services-preview" id="services" aria-labelledby="services-title">
+
+      <!--
+        <div class="section-bg"> : arrière-plan décoratif pour cette section
+        (différent de la section précédente pour créer du rythme visuel)
+      -->
+      <div class="section-bg" aria-hidden="true"></div>
+
+      <div class="container">
+
+        <div class="section-header">
+          <p class="section-label">Nos prestations</p>
+          <h2 class="section-title" id="services-title">Des Services d'Exception</h2>
+          <p class="section-description">
+            Profitez d'une gamme complète de services haut de gamme pour
+            sublimer votre séjour dans notre oasis de luxe.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <!--
+            ═════════════════
+            SERVICE 1 : SPA
+            ═════════════════
+          -->
+          <article class="service-card" aria-label="Service Spa & Bien-être">
+
+            <div class="service-card__icon-wrapper" aria-hidden="true">
+              <i class="fas fa-spa service-card__icon"></i>
+            </div>
+
+            <div class="service-card__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80"
+                alt="Salle de soins du spa Palme Beach avec ambiance zen et bougies" class="service-card__image"
+                loading="lazy" width="400" height="250">
+            </div>
+
+            <div class="service-card__body">
+              <h3 class="service-card__title">Spa &amp; Bien-être</h3>
+              <p class="service-card__description">
+                Hammam traditionnel, massages aux huiles d'argan, soins du corps
+                inspirés des rituels berbères. Un voyage sensoriel complet.
+              </p>
+              <ul class="service-card__highlights">
+                <li><i class="fas fa-check" aria-hidden="true"></i> Hammam traditionnel</li>
+                <li><i class="fas fa-check" aria-hidden="true"></i> Massages sur mesure</li>
+                <li><i class="fas fa-check" aria-hidden="true"></i> Soins à l'argan</li>
+              </ul>
+              <a href="services.html#spa" class="service-card__link">
+                En savoir plus
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+          </article>
+
+          <!--
+            ═══════════════════════════
+            SERVICE 2 : RESTAURANT
+            ═══════════════════════════
+          -->
+          <article class="service-card service-card--center" aria-label="Service Restaurant gastronomique">
+
+            <div class="service-card__icon-wrapper" aria-hidden="true">
+              <i class="fas fa-utensils service-card__icon"></i>
+            </div>
+
+            <div class="service-card__image-wrapper">
+              <img src="images/img16.jpg"
+                alt="Table dressée au restaurant La Palmeraie avec vue sur le jardin de l'hôtel"
+                class="service-card__image" loading="lazy" width="400" height="250">
+            </div>
+
+            <div class="service-card__body">
+              <h3 class="service-card__title">Restaurant La Palmeraie</h3>
+              <p class="service-card__description">
+                Cuisine tunisienne gastronomique revisitée par notre chef étoilé.
+                Saveurs authentiques dans un cadre de palmiers centenaires.
+              </p>
+              <ul class="service-card__highlights">
+                <li><i class="fas fa-check" aria-hidden="true"></i> Chef étoilé Michelin</li>
+                <li><i class="fas fa-check" aria-hidden="true"></i> Produits locaux &amp; bio</li>
+                <li><i class="fas fa-check" aria-hidden="true"></i> Dîner sous les étoiles</li>
+              </ul>
+              <a href="services.html#restaurant" class="service-card__link">
+                En savoir plus
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+          </article>
+
+          <!--
+            ═══════════════════════
+            SERVICE 3 : PISCINE
+            ═══════════════════════
+          -->
+          <article class="service-card" aria-label="Service Piscine et espace aquatique">
+
+            <div class="service-card__icon-wrapper" aria-hidden="true">
+              <i class="fas fa-swimming-pool service-card__icon"></i>
+            </div>
+
+            <div class="service-card__image-wrapper">
+              <img src="images/img3.jpg"
+                alt="Grande piscine extérieure de l'hôtel entourée de chaises longues et palmiers"
+                class="service-card__image" loading="lazy" width="400" height="250">
+            </div>
+
+            <div class="service-card__body">
+              <h3 class="service-card__title">Piscines &amp; Espace Aquatique</h3>
+              <p class="service-card__description">
+                Deux piscines extérieures chauffées, une piscine intérieure et
+                un espace aquatique pour enfants. Détente et fraîcheur garanties.
+              </p>
+              <ul class="service-card__highlights">
+                <li><i class="fas fa-check" aria-hidden="true"></i> Piscine panoramique</li>
+                <li><i class="fas fa-check" aria-hidden="true"></i> Bar piscine (pool-bar)</li>
+                <li><i class="fas fa-check" aria-hidden="true"></i> Espace aquatique enfants</li>
+              </ul>
+              <a href="services.html#piscine" class="service-card__link">
+                En savoir plus
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+
+        <div class="section-cta">
+          <a href="services.html" class="btn btn-primary btn-large">
+            <i class="fas fa-concierge-bell" aria-hidden="true"></i>
+            Tous nos services
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║              WIDGET DE RÉSERVATION RAPIDE                ║
+      ╚══════════════════════════════════════════════════════════╝
+
+      Formulaire simplifié "Rechercher une disponibilité".
+      On le retrouvera en version complète sur reservation.html.
+    -->
+    <section class="booking-widget" id="reserver" aria-labelledby="booking-title">
+
+      <div class="container">
+
+        <div class="booking-box">
+
+          <div class="booking-header">
+            <h2 class="booking-title" id="booking-title">
+              <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+              Vérifier les disponibilités
+            </h2>
+            <p class="booking-subtitle">
+              Trouvez votre chambre idéale en quelques secondes
+            </p>
+          </div>
+
+          <!--
+            <form> : Formulaire HTML
+            action → la page qui reçoit les données (notre page de réservation)
+            method="get" → les données s'ajoutent dans l'URL (?checkin=...&checkout=...)
+                          Utilise "post" quand c'est sensible (mots de passe).
+          -->
+          <form class="booking-form" action="reservation.html" method="get"
+            aria-label="Formulaire de recherche de disponibilités">
+
+            <!--
+              CHAMP DATE D'ARRIVÉE :
+              <label for="checkin"> → relie le texte à l'<input>
+                                      Cliquer sur le label = activer le champ. Accessibilité !
+              <input type="date"> → affiche un calendrier dans le navigateur
+              required → le champ est obligatoire
+              min → date minimum (aujourd'hui, définie par JavaScript)
+            -->
+            <div class="form-group">
+              <label for="checkin" class="form-label">
+                <i class="fas fa-calendar-plus" aria-hidden="true"></i>
+                Arrivée
+              </label>
+              <input type="date" id="checkin" name="checkin" class="form-input" required aria-required="true"
+                aria-describedby="checkin-help">
+              <span id="checkin-help" class="form-hint">Date d'arrivée souhaitée</span>
+            </div>
+
+            <div class="form-group">
+              <label for="checkout" class="form-label">
+                <i class="fas fa-calendar-minus" aria-hidden="true"></i>
+                Départ
+              </label>
+              <input type="date" id="checkout" name="checkout" class="form-input" required aria-required="true"
+                aria-describedby="checkout-help">
+              <span id="checkout-help" class="form-hint">Date de départ souhaitée</span>
+            </div>
+
+            <!--
+              <select> : Liste déroulante
+              <option> : chaque option de la liste
+            -->
+            <div class="form-group">
+              <label for="guests" class="form-label">
+                <i class="fas fa-users" aria-hidden="true"></i>
+                Voyageurs
+              </label>
+              <select id="guests" name="guests" class="form-input" aria-describedby="guests-help">
+                <option value="1">1 adulte</option>
+                <option value="2" selected>2 adultes</option>
+                <option value="3">3 adultes</option>
+                <option value="4">4 adultes</option>
+                <option value="2-1">2 adultes + 1 enfant</option>
+                <option value="2-2">2 adultes + 2 enfants</option>
+              </select>
+              <span id="guests-help" class="form-hint">Nombre de personnes</span>
+            </div>
+
+            <div class="form-group">
+              <label for="room-type" class="form-label">
+                <i class="fas fa-bed" aria-hidden="true"></i>
+                Type de chambre
+              </label>
+              <select id="room-type" name="chambre" class="form-input">
+                <option value="">Tous types</option>
+                <option value="oasis">Chambre Oasis</option>
+                <option value="desert">Suite Désert</option>
+                <option value="royal">Suite Palme Royal</option>
+              </select>
+            </div>
+
+            <!--
+              <button type="submit"> : Bouton d'envoi du formulaire
+            -->
+            <button type="submit" class="btn btn-primary booking-btn">
+              <i class="fas fa-search" aria-hidden="true"></i>
+              Rechercher
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║              SECTION TÉMOIGNAGES                         ║
+      ╚══════════════════════════════════════════════════════════╝
+    -->
+    <section class="testimonials-section" id="avis" aria-labelledby="testimonials-title">
+
+      <div class="container">
+
+        <div class="section-header">
+          <p class="section-label">Ils nous ont choisi</p>
+          <h2 class="section-title" id="testimonials-title">Ce que disent nos clients</h2>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <!--
+            <blockquote> : balise sémantique pour une CITATION.
+            cite → source de la citation (nom, URL)
+          -->
+          <blockquote class="testimonial-card" cite="TripAdvisor">
+            <div class="testimonial-stars" aria-label="5 étoiles sur 5">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-text">
+              "Un séjour de rêve absolument magique. La suite Désert avec vue sur
+              la palmeraie est à couper le souffle. Le personnel est d'une gentillesse
+              exceptionnelle. Je recommande les yeux fermés !"
+            </p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">S</div>
+              <div>
+                <cite class="testimonial-name">Samira B.</cite>
+                <span class="testimonial-origin">Tunis, Tunisie — Juin 2024</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" cite="Booking.com">
+            <div class="testimonial-stars" aria-label="5 étoiles sur 5">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-text">
+              "L'expérience spa avec le hammam traditionnel est incomparable.
+              Le restaurant La Palmeraie nous a proposé des saveurs tunisiennes
+              authentiques d'une finesse remarquable. Un must !"
+            </p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">M</div>
+              <div>
+                <cite class="testimonial-name">Marc &amp; Julie D.</cite>
+                <span class="testimonial-origin">Paris, France — Août 2024</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" cite="Google Reviews">
+            <div class="testimonial-stars" aria-label="4 étoiles sur 5">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <i class="far fa-star" aria-hidden="true"></i>
+            </div>
+            <p class="testimonial-text">
+              "Cadre époustouflant, architecture typique de Tozeur magnifiquement
+              préservée. La piscine panoramique avec vue sur le désert au coucher
+              du soleil est un souvenir que je garderai toute ma vie."
+            </p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">A</div>
+              <div>
+                <cite class="testimonial-name">Ahmed K.</cite>
+                <span class="testimonial-origin">Sfax, Tunisie — Octobre 2024</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+
+        <!-- Badges de confiance -->
+        <div class="trust-badges" aria-label="Plateformes de notation">
+          <div class="trust-badge">
+            <i class="fas fa-award" aria-hidden="true"></i>
+            <span class="trust-score">9.2/10</span>
+            <span class="trust-platform">Booking.com</span>
+          </div>
+          <div class="trust-badge">
+            <i class="fas fa-certificate" aria-hidden="true"></i>
+            <span class="trust-score">4.9/5</span>
+            <span class="trust-platform">TripAdvisor</span>
+          </div>
+          <div class="trust-badge">
+            <i class="fab fa-google" aria-hidden="true"></i>
+            <span class="trust-score">4.8/5</span>
+            <span class="trust-platform">Google</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+      ╔══════════════════════════════════════════════════════════╗
+      ║              SECTION LOCALISATION                        ║
+      ╚══════════════════════════════════════════════════════════╝
+    -->
+    <section class="location-section" aria-labelledby="location-title">
+
+      <div class="container">
+
+        <div class="location-grid">
+
+          <div class="location-info">
+            <p class="section-label">Nous trouver</p>
+            <h2 class="section-title" id="location-title">
+              Au cœur de la palmeraie de Tozeur
+            </h2>
+
+            <address class="location-address">
+              <div class="location-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <span>Route de la Palmeraie, 2200 Tozeur, Tunisie</span>
+              </div>
+              <div class="location-item">
+                <!--
+                  href="tel:+21676123456" :
+                  Le lien téléphonique. Sur mobile, ça ouvre l'appel directement !
+                -->
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <a href="tel:+21676123456">+216 76 123 456</a>
+              </div>
+              <div class="location-item">
+                <!--
+                  href="mailto:..." :
+                  Le lien email. Ouvre le client mail de l'utilisateur.
+                -->
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:contact@palmebeachtozeur.tn">
+                  contact@palmebeachtozeur.tn
+                </a>
+              </div>
+              <div class="location-item">
+                <i class="fas fa-clock" aria-hidden="true"></i>
+                <span>Réception ouverte 24h/24 — 7j/7</span>
+              </div>
+            </address>
+
+            <a href="contact.html" class="btn btn-primary">
+              <i class="fas fa-directions" aria-hidden="true"></i>
+              Comment nous rejoindre
+            </a>
+          </div>
+
+          <!--
+            CARTE GOOGLE MAPS embarquée :
+            <iframe> = intègre un contenu externe dans ta page
+            (ici une carte Google Maps)
+            title → obligatoire pour l'accessibilité
+            loading="lazy" → se charge seulement quand visible
+          -->
+          <div class="location-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.8!2d8.1335!3d33.9202!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDU1JzEyLjciTiA4wrAwNyczNi42IkU!5e0!3m2!1sfr!2stn!4v1234567890"
+              width="100%" height="400" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Carte de localisation — Hôtel Palme Beach Tozeur">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <!-- FIN du <main> -->
+
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║                       PIED DE PAGE (FOOTER)              ║
+    ╚══════════════════════════════════════════════════════════╝
+
+    <footer> = pied de page du site.
+    Contient : logo, liens rapides, contact, réseaux sociaux, copyright.
+    role="contentinfo" → accessibilité
+  -->
+  <footer class="footer" role="contentinfo">
+
+    
+</div>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!--
+          COLONNE 1 : À propos + réseaux sociaux
+        -->
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo" aria-label="Hôtel Palme Beach Tozeur">
+            <span class="logo-icon">🌴</span>
+            <span class="footer-logo-text">
+              <span>Palme Beach</span>
+              <small>Tozeur</small>
+            </span>
+          </a>
+          <p class="footer-description">
+            Votre oasis de luxe au cœur du désert tunisien.
+            5 étoiles, service d'exception, souvenirs inoubliables.
+          </p>
+          <!-- RÉSEAUX SOCIAUX -->
+          <div class="social-links" aria-label="Nos réseaux sociaux">
+            <a href="#" class="social-link" aria-label="Nous suivre sur Facebook">
+              <i class="fab fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Nous suivre sur Instagram">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Nous suivre sur Twitter/X">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Voir notre chaîne YouTube">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!--
+          COLONNE 2 : Liens rapides
+        -->
+        <nav class="footer-nav" aria-label="Liens rapides">
+          <h3 class="footer-nav-title">Navigation</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="chambres.html" class="footer-link">Chambres &amp; Suites</a></li>
+            <li><a href="services.html" class="footer-link">Spa &amp; Services</a></li>
+            <li><a href="services.html#restaurant" class="footer-link">Restaurant</a></li>
+            <li><a href="services.html#piscine" class="footer-link">Piscine</a></li>
+            <li><a href="reservation.html" class="footer-link">Réservation</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!--
+          COLONNE 3 : Services
+        -->
+        <div class="footer-services">
+          <h3 class="footer-nav-title">Nos Services</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="services.html#spa" class="footer-link">Hammam traditionnel</a></li>
+            <li><a href="services.html#spa" class="footer-link">Massages &amp; Soins</a></li>
+            <li><a href="services.html#restaurant" class="footer-link">Gastronomie tunisienne</a></li>
+            <li><a href="services.html#piscine" class="footer-link">Piscines chauffées</a></li>
+            <li><a href="services.html#activites" class="footer-link">Excursions désert</a></li>
+            <li><a href="services.html#evenements" class="footer-link">Séminaires &amp; Mariages</a></li>
+          </ul>
+        </div>
+
+        <!--
+          COLONNE 4 : Contact + Newsletter
+        -->
+        <div class="footer-contact">
+          <h3 class="footer-nav-title">Contact</h3>
+
+          <address class="footer-address">
+            <p>
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              Route de la Palmeraie, 2200 Tozeur
+            </p>
+            <p>
+              <i class="fas fa-phone" aria-hidden="true"></i>
+              <a href="tel:+21676123456">+216 76 123 456</a>
+            </p>
+            <p>
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:contact@palmebeachtozeur.tn">
+                contact@palmebeachtozeur.tn
+              </a>
+            </p>
+          </address>
+
+          <!-- NEWSLETTER -->
+          <div class="newsletter">
+            <h4 class="newsletter-title">Newsletter</h4>
+            <p class="newsletter-text">Recevez nos offres exclusives</p>
+            <form class="newsletter-form" action="#" method="post" aria-label="Inscription à la newsletter">
+              <div class="newsletter-input-group">
+                <label for="newsletter-email" class="sr-only">
+                  Votre adresse email
+                </label>
+                <!--
+                  class="sr-only" → "screen reader only"
+                  Texte visible seulement pour les lecteurs d'écran.
+                  Le label est caché visuellement mais présent pour l'accessibilité.
+                -->
+                <input type="email" id="newsletter-email" name="email" placeholder="votre@email.com"
+                  class="newsletter-input" required aria-required="true">
+                <button type="submit" class="newsletter-btn" aria-label="S'inscrire à la newsletter">
+                  <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!--
+        BAS DE PAGE : copyright + liens légaux
+      -->
+      <div class="footer-bottom">
+        <p class="copyright">
+          <!-- &copy; = le symbole © en HTML -->
+          &copy; 2025 Hôtel Palme Beach Tozeur. Tous droits réservés.
+        </p>
+        <nav class="legal-links" aria-label="Liens légaux">
+          <a href="#" class="legal-link">Politique de confidentialité</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="legal-link">Conditions générales</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="legal-link">Mentions légales</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!--
+    BOUTON "RETOUR EN HAUT" :
+    Apparaît quand on scroll vers le bas.
+    Contrôlé par JavaScript.
+  -->
+  <button class="back-to-top" id="backToTop" aria-label="Retourner en haut de la page" title="Haut de page">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!--
+    ══════════════════════════════════
+    JAVASCRIPT (en bas du <body>)
+    ══════════════════════════════════
+    On met les scripts TOUT EN BAS du body pour deux raisons :
+    1. La page s'affiche AVANT de charger les scripts (meilleure performance)
+    2. Le JavaScript peut accéder au DOM qui est déjà chargé
+
+    defer → le script se charge en parallèle mais s'exécute APRÈS le HTML
+  -->
+
+</body>
+
+</html>
